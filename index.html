@@ -3,1184 +3,453 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Smart Campus by TheDigitalWork — School Attendance, Fees &amp; Parent App</title>
-<meta name="description" content="Smart Campus by TheDigitalWork: gate card attendance for students, fingerprint or card for teachers, instant entry and exit alerts for parents, clear fees tracking, homework, notices and pickup safety. One app for school admin, teachers and parents. Already live in schools.">
-<meta name="theme-color" content="#0b2a4a">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<title>School ERP | School Management Software – TheDigitalWork</title>
+<meta name="description" content="TheDigitalWork School ERP — complete school management software with mobile apps for students, teachers and management, e-learning, school website and smart technology for modern schools in India.">
+<meta name="keywords" content="school ERP, school management software, school app, e-learning, school website, smart school technology, TheDigitalWork">
 <link rel="canonical" href="https://thedigitalwork.in/">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:type" content="website"><meta property="og:site_name" content="TheDigitalWork">
+<meta property="og:title" content="School ERP | School Management Software – TheDigitalWork">
+<meta property="og:description" content="One platform to run your entire school — ERP, mobile apps, e-learning, website and smart technology.">
+<meta property="og:type" content="website">
 <meta property="og:url" content="https://thedigitalwork.in/">
-<meta property="og:title" content="Smart Campus by TheDigitalWork — School Attendance, Fees &amp; Parent App">
-<meta property="og:description" content="Gate card attendance, instant parent alerts, fees, homework and notices. One app for school admin, teachers and parents. Already live in schools.">
-<meta property="og:image" content="https://thedigitalwork.in/assets/og-home.png">
+<link rel="icon" href="favicon.ico">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
-{"@type":"ProfessionalService","@id":"https://thedigitalwork.in/#business","name":"TheDigitalWork","url":"https://thedigitalwork.in/","email":"hello@thedigitalwork.in","telephone":"+91-81268-12317","address":{"@type":"PostalAddress","addressLocality":"Agra","addressRegion":"Uttar Pradesh","addressCountry":"IN"}},
-{"@type":"SoftwareApplication","name":"Smart Campus","applicationCategory":"EducationalApplication","operatingSystem":"Web, Android","url":"https://thedigitalwork.in/smart-campus.html","description":"School attendance, fees and parent communication system. One app for school admin, teachers and parents, each with role-based access.","provider":{"@type":"Organization","name":"TheDigitalWork","url":"https://thedigitalwork.in/"}}]}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TheDigitalWork School ERP","applicationCategory":"BusinessApplication","operatingSystem":"Web, Android, iOS","description":"Complete school management software with ERP, mobile apps, e-learning, school website and smart technology.","provider":{"@type":"Organization","name":"TheDigitalWork","url":"https://thedigitalwork.in","email":"hello@thedigitalwork.in","telephone":"+91-81268-12317","address":{"@type":"PostalAddress","addressLocality":"Agra","postalCode":"282001","addressCountry":"IN"}}}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#111;--mut:#666;--line:#e7e7e7;--acc:#0e7a4f;--bg:#fff}
+:root{--navy:#0a2a5e;--blue:#1463d8;--sky:#eaf2fe;--orange:#ff7a1a;--ink:#16233c;--mut:#5b6b85;--line:#e3ebf7;--bg:#f7faff}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:50}
-.nav{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px;gap:16px}
-.logo{font-weight:800;font-size:1.15rem;letter-spacing:-.02em}.logo span{color:var(--acc)}
-.nav-links{display:flex;gap:32px;list-style:none;font-size:.95rem;color:var(--mut)}
-.nav-links a:hover{color:var(--ink)}
-.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:600;padding:13px 26px;border-radius:999px;border:1px solid var(--ink);cursor:pointer;font-family:inherit;font-size:.98rem}
-.btn:hover{background:var(--acc);border-color:var(--acc)}
-.btn.light{background:#fff;color:var(--ink)}.btn.light:hover{color:#fff;background:var(--ink)}
-.nav .btn{padding:10px 20px;font-size:.92rem}
-/* HERO */
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
-.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center;min-height:min(88vh,760px);padding-top:72px;padding-bottom:64px}
-.hero-copy{max-width:560px}
-.hero h1{font-size:clamp(3.2rem,8vw,6.2rem);line-height:.98;letter-spacing:-.04em;font-weight:800}
-.hero h1 .by{display:block;font-size:clamp(1rem,2vw,1.3rem);font-weight:600;letter-spacing:0;color:var(--mut);margin-top:14px}
-.hero .lead{font-size:clamp(1.1rem,2.2vw,1.35rem);color:#333;margin:26px 0 8px;max-width:480px}
-.hero .live{color:var(--acc);font-weight:700;font-size:.95rem;margin:14px 0 30px}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
-.hero-stage{min-height:420px}
-.tap-note{position:absolute;right:24px;bottom:20px;z-index:2;font-size:.82rem;color:var(--mut)}
-section{padding:96px 0}
-h2{font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.03em;line-height:1.12;font-weight:800;max-width:640px}
-.sub{color:var(--mut);margin-top:14px;max-width:560px;font-size:1.05rem}
-/* feature list rows */
-.rows{margin-top:56px;border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:64px 1fr 1.2fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.row .no{color:var(--acc);font-weight:700;font-size:.9rem}
-.row h3{font-size:1.2rem;letter-spacing:-.01em}
-.row p{color:var(--mut)}
-/* app */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.tick{list-style:none;margin:26px 0}
-.tick li{padding:10px 0;border-bottom:1px solid var(--line)}
-.tick li::before{content:'— ';color:var(--acc);font-weight:700}
-.note{color:var(--mut);margin:18px 0 28px}.note strong{color:var(--ink)}
-.phone-img{max-width:340px;margin:0 auto;width:100%;border:1px solid var(--line);border-radius:24px;display:block}
-/* trust + coming soon as plain text */
-.plain{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:52px}
-.plain h3{font-size:1.1rem;margin-bottom:8px}
-.plain p{color:var(--mut)}
-.soon{color:var(--mut);margin-top:56px;font-size:.98rem}
-.soon strong{color:var(--ink)}
-/* demo */
-.demo-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}
-form{display:grid;gap:18px}
-label{font-size:.88rem;font-weight:600;display:block;margin-bottom:6px}
-input{width:100%;padding:14px 4px;border:none;border-bottom:1px solid #ccc;font-family:inherit;font-size:1rem;background:transparent;outline:none;border-radius:0}
-input:focus{border-bottom-color:var(--acc)}
-form .btn{justify-self:start;margin-top:8px}
-/* agency */
-.work{margin-top:48px;border-top:1px solid var(--line)}
-.work a{display:flex;justify-content:space-between;gap:24px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.work h3{font-size:1.25rem}.work p{color:var(--mut);text-align:right;max-width:420px}
-.work a:hover h3{color:var(--acc)}
-.services{color:var(--mut);margin-top:36px;max-width:640px}
-.services strong{color:var(--ink)}
-footer{border-top:1px solid var(--line);padding:64px 0 40px}
-.fgrid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
-footer p,footer li{color:var(--mut);font-size:.95rem}
-footer ul{list-style:none;display:grid;gap:8px}
-footer h4{font-size:.9rem;margin-bottom:14px}
-.fbot{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--mut);font-size:.88rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-.float-wa{position:fixed;left:20px;bottom:20px;z-index:60;background:#fff;border:1px solid var(--line);border-radius:999px;padding:11px 20px;font-weight:600;font-size:.92rem;box-shadow:0 6px 24px rgba(0,0,0,.08)}
-.float-wa:hover{border-color:var(--acc);color:var(--acc)}
-/* chatbot minimal */
-#chat-toggle{position:fixed;bottom:20px;right:20px;z-index:9991;width:52px;height:52px;border-radius:50%;background:var(--ink);color:#fff;font-size:1.15rem;border:none;cursor:pointer;box-shadow:0 8px 28px rgba(0,0,0,.18)}
-#chat-toggle:hover{background:var(--acc)}
-#chatbot{position:fixed;bottom:84px;right:20px;z-index:9990;width:350px;max-width:calc(100vw - 32px);pointer-events:none}
-.chat-box{display:flex;flex-direction:column;height:min(520px,calc(100dvh - 120px));background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.16);opacity:0;transform:translateY(12px);pointer-events:none;transition:.3s}
-.chat-box.open{opacity:1;transform:none;pointer-events:all}
-.chat-hdr{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line)}
-.chat-av{width:36px;height:36px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center}
-.chat-nm{font-weight:700;font-size:.95rem}.chat-st{font-size:.75rem;color:var(--acc)}
-.chat-xbtn{margin-left:auto;background:none;border:none;font-size:1rem;cursor:pointer;color:var(--mut)}
-.chat-msgs{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
-.msg{max-width:85%;padding:10px 14px;border-radius:14px;font-size:.9rem;line-height:1.5;white-space:pre-wrap}
-.msg.bot{background:#f4f4f4;align-self:flex-start}.msg.user{background:var(--ink);color:#fff;align-self:flex-end}
-.chat-quick{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 12px}
-.qbtn{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-family:inherit;font-size:.82rem;cursor:pointer}
-.qbtn:hover{border-color:var(--acc);color:var(--acc)}
-.chat-inp-wrap{display:flex;gap:8px;padding:14px;border-top:1px solid var(--line)}
-.chat-inp{flex:1;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-family:inherit;font-size:.9rem;outline:none}
-.chat-inp:focus{border-color:var(--acc)}
-.chat-snd{background:var(--ink);color:#fff;width:40px;height:40px;border-radius:50%;border:none;cursor:pointer;flex-shrink:0}
-@media(max-width:820px){
- .nav-links{display:none}
- .hero-inner{grid-template-columns:1fr;min-height:0;padding-top:56px;padding-bottom:40px}
- .hero-stage{min-height:340px}
- .tap-note{display:none}
- section{padding:64px 0}
- .row{grid-template-columns:40px 1fr}.row p{grid-column:2}
- .split,.plain,.demo-grid{grid-template-columns:1fr;gap:36px}
- .work a{flex-direction:column;gap:4px}.work p{text-align:left}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+h1,h2,h3,h4{font-family:Poppins,sans-serif;line-height:1.2;color:var(--navy)}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:600;padding:13px 28px;border-radius:50px;transition:.25s;border:2px solid var(--orange)}
+.btn:hover{background:#e8660c;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.btn.ghost:hover{background:#fff;color:var(--navy)}
+.kicker{color:var(--orange);font-weight:700;letter-spacing:2px;font-size:13px;text-transform:uppercase}
+.sec{padding:84px 0}
+.sec h2{font-size:clamp(28px,4vw,40px);margin:10px 0 14px}
+.sub{color:var(--mut);max-width:760px}
+.center{text-align:center}.center .sub{margin:0 auto}
+.topbar{background:var(--navy);color:#cfe0f7;font-size:13.5px;padding:8px 0}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.topbar a{color:#fff;font-weight:600}
+header{position:sticky;top:0;background:#fff;z-index:50;box-shadow:0 2px 18px rgba(10,42,94,.08)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.logo{display:flex;align-items:center;gap:11px;font-family:Poppins;font-weight:800;font-size:22px;color:var(--navy)}
+.logo .mark{width:42px;height:42px;border-radius:11px;background:linear-gradient(135deg,var(--blue),var(--navy));display:grid;place-items:center;font-size:20px}
+.logo small{display:block;font-size:10.5px;font-weight:600;letter-spacing:2.4px;color:var(--orange)}
+nav{display:flex;gap:26px;font-weight:600;font-size:15px}
+nav a:hover{color:var(--blue)}
+.head-cta{display:flex;align-items:center;gap:14px}
+.burger{display:none;background:none;border:0;font-size:28px;color:var(--navy);cursor:pointer}
+.hero{background:linear-gradient(120deg,#071d42 0%,var(--navy) 55%,#11489c 100%);color:#fff;overflow:hidden;position:relative}
+.hero:before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;background:rgba(20,99,216,.35);right:-160px;top:-220px}
+.hero:after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:rgba(255,122,26,.22);left:-120px;bottom:-180px}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:78px 20px 88px}
+.slide{display:none;animation:fade .6s}
+.slide.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1}}
+.hero h1{color:#fff;font-size:clamp(34px,5vw,56px);font-weight:800;margin:14px 0 16px}
+.hero h1 span{color:var(--orange)}
+.hero p{color:#cfe0f7;font-size:18px;max-width:540px;margin-bottom:30px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.dots{display:flex;gap:9px;margin-top:38px}
+.dots button{width:34px;height:5px;border:0;border-radius:5px;background:rgba(255,255,255,.3);cursor:pointer}
+.dots button.on{background:var(--orange)}
+.dash{background:#fff;border-radius:20px;color:var(--ink);padding:22px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.dash-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.dash-head b{font-family:Poppins;color:var(--navy)}
+.pill{background:#e7f7ee;color:#128a43;font-size:12px;font-weight:700;padding:4px 11px;border-radius:30px}
+.dash-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px}
+.stat small{color:var(--mut);font-size:12px;display:block}
+.stat b{font-size:21px;color:var(--navy);font-family:Poppins}
+.bars{display:flex;align-items:flex-end;gap:9px;height:96px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px}
+.bars i{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(var(--blue),#7db1f2)}
+.bars i:nth-child(3n){background:linear-gradient(var(--orange),#ffb27d)}
+.dash-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.chip{font-size:12.5px;font-weight:600;background:var(--sky);color:var(--navy);padding:6px 12px;border-radius:30px}
+.strip{background:var(--sky);padding:34px 0}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.strip b{font-family:Poppins;font-size:32px;color:var(--navy);display:block}
+.strip span{color:var(--mut);font-size:14px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:36px 0 34px}
+.tabs button{font-family:Poppins;font-weight:600;font-size:15px;padding:12px 24px;border-radius:50px;border:2px solid var(--line);background:#fff;color:var(--navy);cursor:pointer;transition:.2s}
+.tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.panel{display:none}.panel.on{display:block;animation:fade .45s}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{border:1px solid var(--line);border-radius:18px;padding:28px 24px;background:#fff;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(10,42,94,.12);border-color:#c9dcf8}
+.ico{width:58px;height:58px;border-radius:16px;background:var(--sky);display:grid;place-items:center;font-size:27px;margin-bottom:16px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--mut);font-size:14.5px}
+.app-sec{background:linear-gradient(120deg,#071d42,var(--navy));color:#fff}
+.app-sec h2{color:#fff}.app-sec .sub{color:#cfe0f7}
+.app-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.app-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.app-list div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:16px;font-weight:600}
+.app-list span{display:block;font-weight:400;color:#cfe0f7;font-size:13.5px;margin-top:3px}
+.phones{display:flex;gap:22px;justify-content:center}
+.phone{width:215px;background:#0d1526;border-radius:34px;padding:11px;box-shadow:0 28px 60px rgba(0,0,0,.4)}
+.phone:nth-child(2){transform:translateY(34px)}
+.screen{background:#f4f8ff;border-radius:26px;padding:18px 15px;min-height:400px;color:var(--ink)}
+.screen h4{font-size:15px;margin-bottom:4px}
+.screen small{color:var(--mut)}
+.mini{background:#fff;border:1px solid var(--line);border-radius:13px;padding:12px;margin-top:11px;font-size:13px}
+.mini b{color:var(--navy)}
+.mini .bar{height:7px;background:var(--sky);border-radius:6px;margin-top:7px;overflow:hidden}
+.mini .bar i{display:block;height:100%;background:var(--orange);border-radius:6px}
+.journey{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:18px;margin-top:44px}
+.step{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px 20px}
+.step b.num{font-family:Poppins;font-size:15px;color:#fff;background:var(--orange);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;margin-bottom:14px}
+.step h3{font-size:17px;margin-bottom:6px}
+.step p{color:var(--mut);font-size:14px}
+.why-sec{background:var(--bg)}
+.why-grid{display:grid;grid-template-columns:300px 1fr;gap:34px;margin-top:40px;align-items:start}
+.why-menu{display:flex;flex-direction:column;gap:10px}
+.why-menu button{text-align:left;font-family:Poppins;font-weight:600;font-size:15.5px;padding:16px 20px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+.why-menu button.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.why-panel{display:none;background:#fff;border:1px solid var(--line);border-radius:20px;padding:38px}
+.why-panel.on{display:block;animation:fade .4s}
+.why-panel h3{font-size:26px;margin-bottom:12px}
+.why-panel p{color:var(--mut);margin-bottom:22px;max-width:640px}
+.types{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:40px}
+.type{border:1px solid var(--line);border-radius:18px;padding:28px 18px;text-align:center;font-family:Poppins;font-weight:600;color:var(--navy);background:#fff}
+.type .ico{margin:0 auto 13px}
+.type span{display:block;font-family:Inter;font-weight:400;color:var(--mut);font-size:13.5px;margin-top:5px}
+.faq{max-width:820px;margin:40px auto 0}
+.faq details{border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px;background:#fff}
+.faq summary{font-family:Poppins;font-weight:600;color:var(--navy);cursor:pointer}
+.faq p{color:var(--mut);margin-top:10px;font-size:15px}
+.contact{background:linear-gradient(120deg,#071d42,var(--navy));color:#fff}
+.contact h2{color:#fff}.contact .sub{color:#cfe0f7}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:start}
+.cinfo div{margin-top:22px;font-size:16px}
+.cinfo b{color:var(--orange);display:block;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:3px}
+form{background:#fff;border-radius:20px;padding:30px;color:var(--ink)}
+form h3{font-size:22px;margin-bottom:18px}
+form input,form select,form textarea{width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:11px;margin-bottom:13px;font-family:Inter;font-size:15px}
+form button{width:100%;border:0;cursor:pointer;font-size:16px}
+footer{background:#051631;color:#a9bedd;padding:60px 0 0;font-size:14.5px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:38px;padding-bottom:42px}
+footer h4{color:#fff;margin-bottom:16px;font-size:16px}
+footer li{list-style:none;margin-bottom:9px}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);padding:18px 0;text-align:center;font-size:13.5px}
+.wa-float{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:28px;box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:60}
+@media(max-width:960px){
+ nav{display:none;position:absolute;top:74px;left:0;right:0;background:#fff;flex-direction:column;padding:20px;box-shadow:0 20px 30px rgba(0,0,0,.12)}
+ nav.open{display:flex}.burger{display:block}.head-cta .btn{display:none}
+ .hero .wrap,.app-grid,.contact-grid{grid-template-columns:1fr}
+ .strip .wrap{grid-template-columns:repeat(2,1fr)}
+ .why-grid{grid-template-columns:1fr}.why-menu{flex-direction:row;flex-wrap:wrap}
+ .foot{grid-template-columns:1fr 1fr}.phones{flex-wrap:wrap}.phone:nth-child(2){transform:none}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-
-<header><div class="wrap nav">
-<a class="logo" href="/">TheDigital<span>Work</span></a>
-<ul class="nav-links">
-<li><a href="#features">Smart Campus</a></li>
-<li><a href="#app">The App</a></li>
-</ul>
-<a class="btn" href="#demo">Book a Demo</a>
+<div class="topbar"><div class="wrap">
+<span>🏫 School ERP • Mobile App • E-Learning for Modern Schools</span>
+<span>📞 <a href="tel:+918126812317">+91 81268 12317</a> &nbsp; ✉️ <a href="mailto:hello@thedigitalwork.in">hello@thedigitalwork.in</a></span>
+</div></div>
+<header><div class="wrap">
+<a class="logo" href="/"><span class="mark">🎓</span><span>TheDigitalWork<small>SCHOOL ERP</small></span></a>
+<nav id="nav">
+<a href="#offerings">School ERP</a><a href="#app">Mobile App</a><a href="#offerings">E-Learning</a><a href="#why">Why Us</a><a href="#journey">Implementation</a><a href="smart-campus.html">Smart Campus</a><a href="#contact">Contact</a>
+</nav>
+<div class="head-cta"><a class="btn" href="#contact">Book Free Demo</a><button class="burger" onclick="document.getElementById('nav').classList.toggle('open')">☰</button></div>
 </div></header>
 
-<div class="hero">
-<canvas id="gl" aria-hidden="true"></canvas>
-<div class="wrap hero-inner">
-<div class="hero-copy">
-<h1>Smart Campus<span class="by">by thedigitalwork</span></h1>
-<p class="lead">Students tap their ID card at the school gate. Parents get an entry and exit update on their phone. Fees, homework and notices — in one app.</p>
-<p class="live">Already live in schools</p>
-<div class="hero-cta">
-<a class="btn" href="#demo">Book a free demo</a>
-<a class="btn light" href="#features">See features</a>
-</div>
-</div>
-<div class="hero-stage" aria-hidden="true"></div>
-</div>
-<div class="tap-note">Tap the card</div>
-</div>
-
-<section id="features"><div class="wrap">
-<h2>Everything a school runs on, in one place.</h2>
-<p class="sub">Attendance at the gate, fees without the register book, and parents who always know what is happening.</p>
-<div class="rows">
-<div class="row"><span class="no">01</span><h3>Gate card attendance</h3><p>Every student gets an ID card with photo, name and class. One tap at the gate records entry and exit.</p></div>
-<div class="row"><span class="no">02</span><h3>Teacher fingerprint &amp; card</h3><p>Teachers mark attendance with fingerprint or card — whichever suits your school.</p></div>
-<div class="row"><span class="no">03</span><h3>Instant parent alerts</h3><p>The moment a child enters or leaves, the parent gets an update on their phone.</p></div>
-<div class="row"><span class="no">04</span><h3>Clear fees tracking</h3><p>Monthly, quarterly or full-year fees — who has paid, who is pending, class by class, with gentle reminders only to those who still owe.</p></div>
-<div class="row"><span class="no">05</span><h3>Homework &amp; notices</h3><p>Teachers send homework and notices straight to their class parents. School-wide announcements come from the school admin.</p></div>
-<div class="row"><span class="no">06</span><h3>Safe pickup</h3><p>Parents authorise who may pick up their child. The school releases a child only to an authorised person.</p></div>
-<div class="row"><span class="no">07</span><h3>Queries &amp; PTM</h3><p>Parents ask questions and book PTM meetings inside the app. Teachers can message selected parents privately.</p></div>
-<div class="row"><span class="no">08</span><h3>Exams &amp; records</h3><p>Marks, report cards, transfer certificates, kit and uniform tracking — managed from the same system.</p></div>
-</div>
-</div></section>
-
-<section id="app" style="border-top:1px solid var(--line)"><div class="wrap split">
+<section class="hero"><div class="wrap">
 <div>
-<h2>One app for the whole school.</h2>
-<p class="sub">School admin, teachers and parents all use the same single Smart Campus app. The login decides what each person sees.</p>
-<ul class="tick">
-<li>Parents see only their own child</li>
-<li>Teachers see only their own class</li>
-<li>School admin sees the whole school</li>
-<li>Parents and teachers log in with a mobile OTP on WhatsApp</li>
-</ul>
-<p class="note"><strong>Android app:</strong> submitted for Play Store release — public listing in progress.<br>
-<strong>Web app:</strong> opens from a link and installs on the home screen like an app. Entry and exit alerts arrive here once notifications are allowed.</p>
-<a class="btn" href="#demo">Book a free demo</a>
+<div class="slide on">
+<span class="kicker">TheDigitalWork School ERP</span>
+<h1>An Advanced &amp; Comprehensive <span>School Management Software</span></h1>
+<p>Run your entire school from one platform — admissions, attendance, fees, exams, transport and communication, all paperless and in real time.</p>
+<div class="hero-btns"><a class="btn" href="#contact">Book a Free Demo</a><a class="btn ghost" href="#offerings">Explore Modules</a></div>
 </div>
-<div><img class="phone-img" src="assets/smart-campus-admin.svg" alt="Smart Campus school admin dashboard — register, notices, students and attendance" loading="lazy"></div>
+<div class="slide">
+<span class="kicker">E-Learning</span>
+<h1>Complete LMS for All <span>Online Learning</span> Needs</h1>
+<p>Live classes, digital content, assignments and assessments — helping teachers manage online classes and empowering every student to learn from anywhere.</p>
+<div class="hero-btns"><a class="btn" href="#contact">Book a Free Demo</a><a class="btn ghost" href="#offerings">See E-Learning</a></div>
+</div>
+<div class="slide">
+<span class="kicker">Student Safety First</span>
+<h1>Security of Every Student Is Our <span>Top Priority</span></h1>
+<p>Contactless visitor management, GPS bus tracking, RFID gates and face-recognition attendance keep your campus safe and parents informed.</p>
+<div class="hero-btns"><a class="btn" href="#contact">Book a Free Demo</a><a class="btn ghost" href="#offerings">Smart Technology</a></div>
+</div>
+<div class="dots" id="dots"></div>
+</div>
+<div class="dash">
+<div class="dash-head"><b>🏫 School Dashboard</b><span class="pill">● Live</span></div>
+<div class="dash-grid">
+<div class="stat"><small>Students Present</small><b>96.4%</b></div>
+<div class="stat"><small>Fees Collected</small><b>₹18.2L</b></div>
+<div class="stat"><small>Admissions</small><b>342</b></div>
+</div>
+<div class="bars"><i style="height:45%"></i><i style="height:62%"></i><i style="height:52%"></i><i style="height:78%"></i><i style="height:66%"></i><i style="height:88%"></i><i style="height:74%"></i><i style="height:96%"></i></div>
+<div class="dash-row"><span class="chip">✅ Attendance Marked</span><span class="chip">🚌 Buses On Route</span><span class="chip">📩 Circulars Sent</span><span class="chip">💳 Online Fees</span></div>
+</div>
 </div></section>
 
-<section style="border-top:1px solid var(--line)"><div class="wrap">
-<h2>Safe data. Simple setup. Full support.</h2>
-<div class="plain">
-<div><h3>Your school's data stays yours</h3><p>Every school has its own separate data. One school can never see another school's students, parents or fees.</p></div>
-<div><h3>Gate machine &amp; ID cards included</h3><p>The gate machine and student ID cards are supplied and installed by us, included in one simple per-student yearly charge. No extra cost to start.</p></div>
-<div><h3>We set it up at your school</h3><p>We install the machine, import your students and teachers, print the cards and train your staff.</p></div>
-<div><h3>Support when you need it</h3><p>Call or WhatsApp us and talk to the team that built the system.</p></div>
-</div>
-<p class="soon"><strong>Coming soon:</strong> bus tracking, online fees payment and admission enquiry. These are planned — they are not part of the system today.</p>
+<section class="strip"><div class="wrap">
+<div><b>40+</b><span>ERP Modules</span></div>
+<div><b>5</b><span>Mobile Apps</span></div>
+<div><b>100%</b><span>Paperless Working</span></div>
+<div><b>24×7</b><span>Cloud Access</span></div>
 </div></section>
 
-<section id="demo" style="border-top:1px solid var(--line)"><div class="wrap demo-grid">
+<section class="sec" id="offerings"><div class="wrap">
+<div class="center">
+<span class="kicker">Our Comprehensive Offerings</span>
+<h2>One Platform for Every School Need</h2>
+<p class="sub">Join the league of futuristic schools with a complete school management software that meets all your school-specific needs — from classroom to campus gate.</p>
+</div>
+<div class="tabs" id="tabs">
+<button class="on" data-p="p-erp">School ERP</button>
+<button data-p="p-app">Mobile App</button>
+<button data-p="p-elearn">E-Learning</button>
+<button data-p="p-web">Website</button>
+<button data-p="p-smart">Smart Technology</button>
+</div>
+
+<div class="panel on" id="p-erp"><div class="cards">
+<div class="card"><div class="ico">📚</div><h3>Academics</h3><p>Timetable, attendance, homework, examinations, report cards and student performance — the complete academic cycle, online.</p></div>
+<div class="card"><div class="ico">🗂️</div><h3>Administration</h3><p>Admissions, enquiries, student records, certificates and day-to-day administrative processes without paperwork.</p></div>
+<div class="card"><div class="ico">👥</div><h3>Human Resources</h3><p>Staff records, recruitment, leave, payroll and appraisal — manage your entire team from one dashboard.</p></div>
+<div class="card"><div class="ico">💰</div><h3>Finance</h3><p>Fee collection, receipts, dues, concessions and complete accounts with a close watch on every transaction.</p></div>
+</div></div>
+
+<div class="panel" id="p-app"><div class="cards">
+<div class="card"><div class="ico">🎒</div><h3>Student App</h3><p>Circulars, homework, e-learning, timetable and online fee submission — everything for students and parents in one app.</p></div>
+<div class="card"><div class="ico">👩‍🏫</div><h3>Teacher App</h3><p>Attendance, marks entry, homework, class updates and parent communication, right from the teacher's phone.</p></div>
+<div class="card"><div class="ico">📊</div><h3>Management App</h3><p>Live reports on fees, admissions, attendance and performance for principals and school management, anytime.</p></div>
+<div class="card"><div class="ico">🪪</div><h3>Visitor App</h3><p>Track and categorise genuine visitors, approve appointments and keep unwanted entry away from your campus.</p></div>
+<div class="card"><div class="ico">🚌</div><h3>Transport App</h3><p>Live bus tracking and route management for parents and school — safe journeys, informed parents.</p></div>
+</div></div>
+
+<div class="panel" id="p-elearn"><div class="cards">
+<div class="card"><div class="ico">🎥</div><h3>Online Classes</h3><p>Live classes integrated with Google Meet and Zoom — students join scheduled classes directly from the app.</p></div>
+<div class="card"><div class="ico">📖</div><h3>Digital Content</h3><p>Notes, PDFs, audio and video learning resources that students can access anytime, as many times as needed.</p></div>
+<div class="card"><div class="ico">✏️</div><h3>Online Assignment</h3><p>Create homework, assignments and project work, collect submissions and review them digitally.</p></div>
+<div class="card"><div class="ico">📝</div><h3>Online Assessment</h3><p>Conduct quizzes and tests — both subjective and objective — with instant results and analysis.</p></div>
+<div class="card"><div class="ico">🛡️</div><h3>Exam Proctoring</h3><p>Secure online examinations in a virtual environment that feels just like a classroom exam.</p></div>
+</div></div>
+
+<div class="panel" id="p-web"><div class="cards">
+<div class="card"><div class="ico">🌐</div><h3>Responsive Website</h3><p>We also build beautiful, fast school websites that look perfect on mobile, tablet and desktop.</p></div>
+<div class="card"><div class="ico">🔄</div><h3>Dynamic Content</h3><p>Notices, circulars, calendar, news, gallery, birthdays and results — updated automatically from your ERP.</p></div>
+<div class="card"><div class="ico">🧩</div><h3>CMS</h3><p>Update your school website yourself, without any technical knowledge.</p></div>
+<div class="card"><div class="ico">🔍</div><h3>SEO &amp; SMO</h3><p>Get found by parents searching for schools online with search and social optimisation.</p></div>
+</div></div>
+
+<div class="panel" id="p-smart"><div class="cards">
+<div class="card"><div class="ico">💬</div><h3>Business WhatsApp</h3><p>Fee reminders, circulars and alerts delivered to parents on WhatsApp, integrated with your ERP.</p></div>
+<div class="card"><div class="ico">🪷</div><h3>RFID</h3><p>RFID-based entry and attendance that ensures every child's safety inside the school premises.</p></div>
+<div class="card"><div class="ico">🙂</div><h3>Face Recognition</h3><p>Biometric face-recognition attendance for staff, synced automatically with the HR module.</p></div>
+<div class="card"><div class="ico">📍</div><h3>GPS</h3><p>GPS tracking that ensures your child's safety in the school bus, with live location for parents.</p></div>
+<div class="card"><div class="ico">💳</div><h3>Payment Gateway</h3><p>Online fee payment integrated with the fee module — convenient for parents, automatic for accounts.</p></div>
+<div class="card"><div class="ico">🏷️</div><h3>Barcode</h3><p>Barcode generation and printing for library books, ID cards and inventory using a regular printer.</p></div>
+<div class="card"><div class="ico">🔳</div><h3>QR Code</h3><p>QR-based visitor check-in, appointments and quick access across campus systems.</p></div>
+<div class="card"><div class="ico">🤖</div><h3>Smart Automation</h3><p>We also work in smart technology — automation that saves your staff hours every single day.</p></div>
+</div></div>
+</div></section>
+
+<section class="sec app-sec" id="app"><div class="wrap"><div class="app-grid">
 <div>
-<h2>Book a free demo at your school.</h2>
-<p class="sub">Fill this in and it opens WhatsApp with your details ready to send. We will show the full system on a phone, at your school.</p>
+<span class="kicker">Explore Our Most Advanced</span>
+<h2>School Mobile App</h2>
+<p class="sub">The TheDigitalWork School Mobile App ensures that all essential school-related tasks are completed from anywhere, anytime — with just a tap.</p>
+<div class="app-list">
+<div>🎒 Student &amp; Parent App<span>Homework, fees, circulars, results</span></div>
+<div>👩‍🏫 Teacher App<span>Attendance, marks, class updates</span></div>
+<div>📊 Management App<span>Live reports for leadership</span></div>
+<div>🚌 Transport App<span>Live bus tracking for parents</span></div>
 </div>
-<form id="demo-form">
-<div><label for="d-name">Your name</label><input id="d-name" required autocomplete="name" placeholder="Your full name"></div>
-<div><label for="d-mobile">Mobile number</label><input id="d-mobile" required type="tel" autocomplete="tel" placeholder="+91 ..."></div>
-<div><label for="d-school">School name</label><input id="d-school" required placeholder="Your school"></div>
-<div><label for="d-city">City</label><input id="d-city" required placeholder="Your city"></div>
-<button class="btn" type="submit">Send on WhatsApp</button>
+<p style="margin-top:28px"><a class="btn" href="#contact">Get the App for Your School</a></p>
+</div>
+<div class="phones">
+<div class="phone"><div class="screen">
+<h4>Namaste, Aarav 👋</h4><small>Class 8-B • Roll No. 14</small>
+<div class="mini"><b>📚 Today's Homework</b><br>Maths Ch. 7 • Science diagram<div class="bar"><i style="width:70%"></i></div></div>
+<div class="mini"><b>💳 Fee Due</b><br>Term 2 — Pay online in 1 tap</div>
+<div class="mini"><b>📩 Circular</b><br>Annual Day rehearsal, Friday 9 AM</div>
+<div class="mini"><b>🚌 Bus No. 4</b><br>Arriving in 6 minutes</div>
+</div></div>
+<div class="phone"><div class="screen">
+<h4>Principal Dashboard</h4><small>Today at a glance</small>
+<div class="mini"><b>✅ Attendance</b><br>96.4% students present<div class="bar"><i style="width:96%"></i></div></div>
+<div class="mini"><b>💰 Fees Today</b><br>₹2,84,500 collected online</div>
+<div class="mini"><b>🎓 New Admissions</b><br>18 enquiries this week</div>
+<div class="mini"><b>🪪 Visitors</b><br>12 approved • 0 pending</div>
+</div></div>
+</div>
+</div></div></section>
+
+<section class="sec" id="journey"><div class="wrap">
+<div class="center">
+<span class="kicker">We're Here to Help You Succeed</span>
+<h2>Your School, Live in Days — Not Months</h2>
+<p class="sub">Simplicity is the ultimate sophistication. We design every solution with this principle in mind — friendly onboarding, deep understanding of your school, and ready availability to help.</p>
+</div>
+<div class="journey">
+<div class="step"><b class="num">1</b><h3>Free Demo</h3><p>See the complete ERP and apps live, mapped to your school's processes.</p></div>
+<div class="step"><b class="num">2</b><h3>Setup &amp; Configuration</h3><p>Classes, sections, fee heads, roles and permissions configured for you.</p></div>
+<div class="step"><b class="num">3</b><h3>Data Migration</h3><p>Student, staff and previous records ported safely — no data loss.</p></div>
+<div class="step"><b class="num">4</b><h3>Training</h3><p>Hands-on training for admin, teachers and accounts staff.</p></div>
+<div class="step"><b class="num">5</b><h3>Go Live</h3><p>Apps rolled out to parents, teachers and management.</p></div>
+<div class="step"><b class="num">6</b><h3>Ongoing Support</h3><p>Dedicated support team for your school and parent help desk.</p></div>
+</div>
+</div></section>
+
+<section class="sec why-sec" id="why"><div class="wrap">
+<span class="kicker">Why TheDigitalWork</span>
+<h2>Built for the Smooth Running of Your School</h2>
+<p class="sub">Our School ERP has every feature a school requires for day-to-day tasks — go paperless and control every report with just a click.</p>
+<div class="why-grid">
+<div class="why-menu" id="whyMenu">
+<button class="on" data-w="w1">🖥️ Interface</button>
+<button data-w="w2">🔒 Security</button>
+<button data-w="w3">🤝 Support</button>
+<button data-w="w4">🌍 Accessibility</button>
+<button data-w="w5">🔄 Migrations</button>
+<button data-w="w6">📩 Communications</button>
+<button data-w="w7">🌿 Paperless</button>
+</div>
+<div>
+<div class="why-panel on" id="w1"><h3>User-Friendly Interface</h3><p>Created with school users in mind. Anyone with basic computer and email knowledge can start within minutes of first login — no engineer needed to manage daily operations.</p><a class="btn" href="#contact">Connect With Us →</a></div>
+<div class="why-panel" id="w2"><h3>Data Security &amp; Backup</h3><p>Cloud-based storage with automatic backup — no hardware investment. Role-based access, OTP authentication and audit logs keep your school's data safe.</p><a class="btn" href="#contact">Connect With Us →</a></div>
+<div class="why-panel" id="w3"><h3>Excellent Client Support</h3><p>A dedicated technical support team for your school and a parent help desk for login and fee queries — resolved at the earliest, every time.</p><a class="btn" href="#contact">Connect With Us →</a></div>
+<div class="why-panel" id="w4"><h3>Anytime, Anywhere Accessibility</h3><p>Cloud technology means your ERP works anywhere, anytime. All you need is an internet connection — office, home or on the move.</p><a class="btn" href="#contact">Connect With Us →</a></div>
+<div class="why-panel" id="w5"><h3>Easy Data Migration</h3><p>Well-planned implementation with data porting of previous years' records — setup completed without taking much of your time.</p><a class="btn" href="#contact">Connect With Us →</a></div>
+<div class="why-panel" id="w6"><h3>Easy &amp; Faster Communication</h3><p>Parents no longer need to visit school for every discussion. Daily remarks, circulars and alerts reach parents instantly on app and WhatsApp.</p><a class="btn" href="#contact">Connect With Us →</a></div>
+<div class="why-panel" id="w7"><h3>Paperless Work &amp; Better Reporting</h3><p>End the paperwork and the risk of lost records. Fee reports, admission reports and every management report — ready in one click, with zero downtime.</p><a class="btn" href="#contact">Connect With Us →</a></div>
+</div>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="center">
+<span class="kicker">Our Clients</span>
+<h2>Built for Every Type of School</h2>
+<p class="sub">From a single campus to a chain of schools — one platform that grows with you.</p>
+</div>
+<div class="types">
+<div class="type"><div class="ico">🏫</div>CBSE Schools<span>Complete board-ready processes</span></div>
+<div class="type"><div class="ico">🎓</div>ICSE Schools<span>Academics to report cards</span></div>
+<div class="type"><div class="ico">📘</div>State Board Schools<span>Regional language friendly</span></div>
+<div class="type"><div class="ico">🏠</div>Residential Schools<span>Hostel, mess &amp; visitor control</span></div>
+<div class="type"><div class="ico">☀️</div>Day Schools<span>Transport &amp; parent app first</span></div>
+<div class="type"><div class="ico">🏢</div>School Chains<span>Centralised MIS for all branches</span></div>
+</div>
+</div></section>
+
+<section class="sec why-sec"><div class="wrap">
+<div class="center">
+<span class="kicker">Questions</span>
+<h2>Frequently Asked Questions</h2>
+</div>
+<div class="faq">
+<details><summary>What does TheDigitalWork School ERP include?</summary><p>Everything a school needs in one platform — academics, administration, HR and finance modules, mobile apps for students, teachers, management, visitors and transport, complete e-learning, and smart technology like GPS, RFID and WhatsApp integration. We also build school websites that connect directly with the ERP.</p></details>
+<details><summary>Can parents pay fees online?</summary><p>Yes. The fee module is integrated with an online payment gateway, so parents can pay from the mobile app and receipts are generated automatically.</p></details>
+<details><summary>How long does implementation take?</summary><p>Setup, data migration and staff training are planned so your school goes live in days, not months — without disturbing daily operations.</p></details>
+<details><summary>Is our school's data safe?</summary><p>Yes. Data lives on secure cloud servers with automatic backups, role-based access, OTP authentication and complete audit logs.</p></details>
+<details><summary>Do you also make school websites?</summary><p>Yes — along with the ERP, we work in website development and smart technology for schools, so your website, apps and ERP all stay in sync.</p></details>
+<details><summary>How do we see a demo?</summary><p>Book a free demo using the form below or call us on +91 81268 12317. We will show the complete system mapped to your school's needs.</p></details>
+</div>
+</div></section>
+
+<section class="sec contact" id="contact"><div class="wrap"><div class="contact-grid">
+<div>
+<span class="kicker">Book a Free Demo</span>
+<h2>See Your School Run on One Platform</h2>
+<p class="sub">Tell us about your school and we will schedule a live demo of the ERP, mobile apps and e-learning — at your convenience.</p>
+<div class="cinfo">
+<div><b>Sales Enquiry</b><a href="tel:+918126812317">+91 81268 12317</a> • <a href="tel:+917617555488">+91 76175 55488</a></div>
+<div><b>Email</b><a href="mailto:hello@thedigitalwork.in">hello@thedigitalwork.in</a></div>
+<div><b>Office</b>Near Delhi Public School, Agra 282001, India</div>
+<div><b>Working Hours</b>Open 24 Hours, All Days</div>
+</div>
+</div>
+<form id="demoForm">
+<h3>Request a Callback</h3>
+<input required id="f-name" placeholder="Your Name">
+<input required id="f-school" placeholder="School Name">
+<input required id="f-phone" type="tel" placeholder="Mobile Number">
+<input id="f-city" placeholder="City">
+<select id="f-interest">
+<option>School ERP</option><option>Mobile App</option><option>E-Learning</option><option>School Website</option><option>Smart Technology</option><option>Complete Package</option>
+</select>
+<textarea id="f-msg" rows="3" placeholder="Anything specific you want to see in the demo?"></textarea>
+<button class="btn" type="submit">Book My Free Demo →</button>
 </form>
-</div></section>
-
+</div></div></section>
 
 <footer><div class="wrap">
-<div class="fgrid">
-<div style="max-width:320px"><a class="logo" href="/">TheDigital<span>Work</span></a>
-<p style="margin-top:14px">Smart Campus — attendance, fees, homework and parent updates for schools. Based in Agra, working across India.</p></div>
-<div><h4>Smart Campus</h4><ul>
-<li><a href="#features">Features</a></li><li><a href="#app">The App</a></li>
-<li><a href="smart-campus.html">Smart Campus page</a></li><li><a href="#demo">Book a Demo</a></li></ul></div>
-<div><h4>Contact</h4><ul>
-<li><a href="tel:+918126812317">+91 81268 12317</a> · <a href="https://wa.me/918126812317" target="_blank" rel="noopener">WhatsApp</a></li>
-<li><a href="tel:+917617555488">+91 76175 55488</a> · <a href="https://wa.me/917617555488" target="_blank" rel="noopener">WhatsApp</a></li>
-<li><a href="mailto:hello@thedigitalwork.in">hello@thedigitalwork.in</a></li>
-<li>Agra, Uttar Pradesh, India</li></ul></div>
+<div class="foot">
+<div>
+<a class="logo" href="/" style="color:#fff"><span class="mark">🎓</span><span>TheDigitalWork<small>SCHOOL ERP</small></span></a>
+<p style="margin-top:16px">Complete school management software — ERP, mobile apps and e-learning for modern schools. We also work in school websites and smart technology.</p>
 </div>
-<div class="fbot"><span>© TheDigitalWork</span><span>Smart Campus by thedigitalwork</span></div>
+<div><h4>Offerings</h4><ul>
+<li><a href="#offerings">School ERP</a></li>
+<li><a href="#app">Mobile App</a></li>
+<li><a href="#offerings">E-Learning</a></li>
+<li><a href="#offerings">School Website</a></li>
+<li><a href="#offerings">Smart Technology</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="#why">Why TheDigitalWork</a></li>
+<li><a href="#journey">Implementation</a><a href="smart-campus.html">Smart Campus</a></li>
+<li><a href="#contact">Book a Demo</a></li>
+<li><a href="privacy-policy.html">Privacy Policy</a></li>
+<li><a href="terms-of-service.html">Terms of Service</a></li>
+<li><a href="refund-policy.html">Refund Policy</a></li>
+</ul></div>
+<div><h4>Contact</h4><ul>
+<li>📞 <a href="tel:+918126812317">+91 81268 12317</a></li>
+<li>📞 <a href="tel:+917617555488">+91 76175 55488</a></li>
+<li>✉️ <a href="mailto:hello@thedigitalwork.in">hello@thedigitalwork.in</a></li>
+<li>📍 Near Delhi Public School, Agra 282001</li>
+</ul></div>
+</div>
+<div class="copy">© 2026 TheDigitalWork • School ERP | School Management Software • All rights reserved.</div>
 </div></footer>
 
-<a class="float-wa" href="https://wa.me/918126812317?text=Hi%2C+I+want+a+Smart+Campus+demo+for+my+school" target="_blank" rel="noopener">WhatsApp us</a>
+<a class="wa-float" href="https://wa.me/918126812317?text=Namaste!%20Mujhe%20School%20ERP%20ka%20free%20demo%20chahiye." target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
 
 <script>
-document.getElementById('demo-form').addEventListener('submit',function(e){
+// Hero carousel
+const slides=document.querySelectorAll('.slide'),dotsBox=document.getElementById('dots');let cur=0,timer;
+slides.forEach((_,i)=>{const b=document.createElement('button');if(i===0)b.className='on';b.onclick=()=>go(i);dotsBox.appendChild(b)});
+function go(i){slides[cur].classList.remove('on');dotsBox.children[cur].classList.remove('on');cur=i;slides[cur].classList.add('on');dotsBox.children[cur].classList.add('on');restart()}
+function restart(){clearInterval(timer);timer=setInterval(()=>go((cur+1)%slides.length),5000)}
+restart();
+// Offerings tabs
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('#tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.querySelectorAll('.panel').forEach(p=>p.classList.remove('on'));
+ document.getElementById(b.dataset.p).classList.add('on');
+});
+// Why tabs
+document.querySelectorAll('#whyMenu button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('#whyMenu button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.querySelectorAll('.why-panel').forEach(p=>p.classList.remove('on'));
+ document.getElementById(b.dataset.w).classList.add('on');
+});
+// Demo form -> WhatsApp
+document.getElementById('demoForm').addEventListener('submit',e=>{
  e.preventDefault();
- var t='Hi, I want a Smart Campus demo for my school.\nName: '+document.getElementById('d-name').value+'\nMobile: '+document.getElementById('d-mobile').value+'\nSchool: '+document.getElementById('d-school').value+'\nCity: '+document.getElementById('d-city').value;
- window.open('https://wa.me/918126812317?text='+encodeURIComponent(t),'_blank');
+ const v=id=>document.getElementById(id).value.trim();
+ const text=`Namaste! Mujhe School ERP ka free demo chahiye.%0AName: ${encodeURIComponent(v('f-name'))}%0ASchool: ${encodeURIComponent(v('f-school'))}%0APhone: ${encodeURIComponent(v('f-phone'))}%0ACity: ${encodeURIComponent(v('f-city'))}%0AInterest: ${encodeURIComponent(v('f-interest'))}%0AMessage: ${encodeURIComponent(v('f-msg'))}`;
+ window.open('https://wa.me/918126812317?text='+text,'_blank');
 });
-</script>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
-<script type="module">
-import * as THREE from 'three';
-const canvas=document.getElementById('gl'), hero=canvas.parentElement;
-const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let renderer;
-try{ renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true}); }
-catch(e){ canvas.style.display='none'; throw e; }
-renderer.setPixelRatio(Math.min(devicePixelRatio,1.75));
-const scene=new THREE.Scene();
-const camera=new THREE.PerspectiveCamera(38,1,.1,100); camera.position.set(0,.4,9);
-scene.add(new THREE.AmbientLight(0xffffff,1.35));
-const key=new THREE.DirectionalLight(0xffffff,2.2); key.position.set(4,6,6); scene.add(key);
-const rim=new THREE.DirectionalLight(0x0e7a4f,1.1); rim.position.set(-5,2,-4); scene.add(rim);
-
-// ID card front texture drawn on canvas
-function cardTexture(){
- const c=document.createElement('canvas'); c.width=640; c.height=960;
- const x=c.getContext('2d');
- x.fillStyle='#ffffff'; x.fillRect(0,0,640,960);
- x.fillStyle='#0e7a4f'; x.fillRect(0,0,640,150);
- x.fillStyle='#fff'; x.font='800 64px Arial'; x.fillText('S',48,102);
- x.font='700 34px Arial'; x.fillText('Smart Campus',120,84);
- x.font='400 24px Arial'; x.fillStyle='rgba(255,255,255,.85)'; x.fillText('STUDENT ID CARD',120,120);
- // photo
- x.fillStyle='#e8f3ee'; x.beginPath(); x.arc(320,360,118,0,7); x.fill();
- x.fillStyle='#0e7a4f'; x.beginPath(); x.arc(320,322,44,0,7); x.fill();
- x.beginPath(); x.arc(320,452,72,Math.PI,0); x.fill();
- // lines
- x.fillStyle='#111'; x.font='800 44px Arial'; x.textAlign='center'; x.fillText('Aarav Sharma',320,580);
- x.fillStyle='#666'; x.font='400 30px Arial'; x.fillText('Class 5 · Section A',320,632);
- x.fillStyle='#e7e7e7'; x.fillRect(150,690,340,14); x.fillRect(190,730,260,14);
- // chip
- x.strokeStyle='#0e7a4f'; x.lineWidth=5;
- x.beginPath(); x.arc(320,850,34,0,7); x.stroke();
- x.beginPath(); x.arc(320,850,58,-.9,.9); x.stroke();
- x.beginPath(); x.arc(320,850,82,-.9,.9); x.stroke();
- const t=new THREE.CanvasTexture(c); t.colorSpace=THREE.SRGBColorSpace; t.anisotropy=4; return t;
-}
-const group=new THREE.Group(); scene.add(group);
-const cardTex=cardTexture();
-const cardMat=new THREE.MeshStandardMaterial({map:cardTex,emissive:0xffffff,emissiveMap:cardTex,emissiveIntensity:.1,roughness:.35,metalness:.05});
-const edgeMat=new THREE.MeshStandardMaterial({color:0xf2f2f2,roughness:.5});
-const card=new THREE.Mesh(new THREE.BoxGeometry(2.15,3.22,.07),[edgeMat,edgeMat,edgeMat,edgeMat,cardMat,edgeMat]);
-group.add(card);
-// lanyard hole ring
-const ring=new THREE.Mesh(new THREE.TorusGeometry(.17,.035,16,40),new THREE.MeshStandardMaterial({color:0x111111,roughness:.4}));
-ring.position.y=1.78; group.add(ring);
-// tap ripple rings under card
-const ripples=[];
-for(let i=0;i<3;i++){
- const m=new THREE.Mesh(new THREE.RingGeometry(.95,1.0,64),
-  new THREE.MeshBasicMaterial({color:0x0e7a4f,transparent:true,opacity:0,side:THREE.DoubleSide}));
- m.rotation.x=-Math.PI/2; m.position.y=-2.05; scene.add(m); ripples.push(m);
-}
-// particles
-const N=260, pos=new Float32Array(N*3);
-for(let i=0;i<N;i++){ pos[i*3]=(Math.random()-.5)*11; pos[i*3+1]=(Math.random()-.5)*6.5; pos[i*3+2]=-1-Math.random()*3; }
-const pg=new THREE.BufferGeometry(); pg.setAttribute('position',new THREE.BufferAttribute(pos,3));
-const points=new THREE.Points(pg,new THREE.PointsMaterial({color:0x0e7a4f,size:.045,transparent:true,opacity:.55}));
-scene.add(points);
-
-let mx=0,my=0,tx=0,ty=0,tap=0;
-addEventListener('pointermove',e=>{ mx=(e.clientX/innerWidth-.5)*2; my=(e.clientY/innerHeight-.5)*2; },{passive:true});
-hero.addEventListener('pointerdown',()=>{ tap=1; });
-function layout(){
- const w=hero.clientWidth,h=hero.clientHeight;
- renderer.setSize(w,h,false);
- camera.aspect=w/h; camera.updateProjectionMatrix();
- const mobile=w<821;
- group.position.x=mobile?0:2.35;
- group.position.y=mobile?-1.55:.1;
- const s=mobile?.66:1; group.scale.setScalar(s);
- ripples.forEach(r=>{r.position.x=group.position.x; r.position.y=group.position.y-2.05*s;});
-}
-layout(); addEventListener('resize',layout);
-const clock=new THREE.Clock();
-function frame(){
- const t=clock.getElapsedTime();
- tx+=(mx-tx)*.045; ty+=(my-ty)*.045;
- tap=Math.max(0,tap-.012);
- const dip=Math.sin(Math.min(1,tap)*Math.PI)*.55;
- group.rotation.y=-.32+tx*.55+Math.sin(t*.5)*.08;
- group.rotation.x=ty*.28+Math.sin(t*.7)*.04;
- group.position.y=(hero.clientWidth<821?-1.55:.1)+Math.sin(t*1.15)*.14-dip;
- points.rotation.y=t*.02;
- ripples.forEach((r,i)=>{
-   const p=((t*.45)+i/3)%1;
-   const boost=1+tap*1.6;
-   r.scale.setScalar((.4+p*2.6)*boost);
-   r.material.opacity=(1-p)*(.34+tap*.5);
- });
- renderer.render(scene,camera);
- if(!reduced) requestAnimationFrame(frame);
-}
-frame();
-</script>
-<div id="chatbot">
-  <div class="chat-box" id="chat-box" role="dialog" aria-label="AI Assistant">
-    <div class="chat-hdr">
-      <div class="chat-av">&#129302;</div>
-      <div><div class="chat-nm">TDW Assistant</div><div class="chat-st">Online now</div></div>
-      <button class="chat-xbtn" id="chat-xbtn" aria-label="Close chat">&#10005;</button>
-    </div>
-    <div class="chat-msgs" id="chat-msgs" aria-live="polite" data-lenis-prevent></div>
-    <div class="chat-quick" id="chat-quick">
-      <button class="qbtn">Pricing</button>
-      <button class="qbtn">Smart Campus features</button>
-      <button class="qbtn">Timeline</button>
-      <button class="qbtn">Book a demo</button>
-      <button class="qbtn">Location</button>
-    </div>
-    <div class="chat-inp-wrap">
-      <input class="chat-inp" type="text" id="chat-inp" placeholder="Ask anything..." aria-label="Chat message">
-      <button class="chat-snd" id="chat-snd" aria-label="Send">&#8593;</button>
-    </div>
-  </div>
-</div>
-<button id="chat-toggle" aria-label="Open AI Assistant">&#128172;</button>
-<script>
-document.getElementById('demo-form').addEventListener('submit',function(e){
- e.preventDefault();
- var t='Hi, I want a Smart Campus demo for my school.\nName: '+document.getElementById('d-name').value+'\nMobile: '+document.getElementById('d-mobile').value+'\nSchool: '+document.getElementById('d-school').value+'\nCity: '+document.getElementById('d-city').value;
- window.open('https://wa.me/918126812317?text='+encodeURIComponent(t),'_blank');
-});
-document.querySelectorAll('.tab').forEach(function(tab){
- tab.addEventListener('click',function(){
-  document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('active')});
-  tab.classList.add('active');
-  var f=tab.dataset.filter;
-  document.querySelectorAll('#feature-grid .card').forEach(function(c){
-   c.style.display=(f==='all'||c.dataset.cat===f)?'':'none';
-  });
- });
-});
-</script>
-<script>
-(function(){
-/* ============================================================
-   14. AI CHATBOT
-   ============================================================ */
-var chatBox = document.getElementById('chat-box');
-var chatToggle = document.getElementById('chat-toggle');
-var chatXBtn = document.getElementById('chat-xbtn');
-var chatMsgs = document.getElementById('chat-msgs');
-var chatInp = document.getElementById('chat-inp');
-var chatSnd = document.getElementById('chat-snd');
-var chatQuick = document.getElementById('chat-quick');
-var chatOpen = false;
-
-
-var botKnowledge = [
-  {
-    keys: ['website price', 'website cost', 'web design price', 'website development price'],
-    answer: '🌐 Website projects: ₹15,000 is only a reference price, not the final price. The final price depends on pages, features, design and integrations. For the final price, connect on WhatsApp or call us.'
-  },
-  {
-    keys: ['chatbot price', 'ai chatbot price', 'automation price'],
-    answer: '🤖 AI chatbot projects: ₹20,000 is only a reference price, not the final price. The final price depends on integrations, knowledge base, workflows and the level of AI required. For the final price, connect on WhatsApp or call us.'
-  },
-  {
-    keys: ['app price', 'mobile app price', 'app cost'],
-    answer: '📱 Mobile app projects: ₹50,000 is only a reference price, not the final price. The final price depends on features, platforms, backend and design requirements. For the final price, connect on WhatsApp or call us.'
-  },
-  {
-    keys: ['marketing price', 'digital marketing price', 'ads cost'],
-    answer: '📈 Digital marketing packages: ₹10,000/month is only a reference price, not the final price. The final price depends on advertising budget, platforms and campaign scope. For the final price, connect on WhatsApp or call us.'
-  },
-  {
-    keys: ['pricing', 'price', 'cost', 'budget', 'quote', 'charges', 'rates', 'how much'],
-    answer: 'Our reference prices are only a reference, not the final price: websites ₹15,000, AI chatbots ₹20,000, mobile apps ₹50,000 and digital marketing ₹10,000/month. For the final price, connect on WhatsApp or call us — it depends on your exact work.'
-  },
-  {
-    keys: ['web design', 'website design', 'web development', 'website development', 'website', 'web design'],
-    answer: '🌐 We design and develop business websites, landing pages and e-commerce stores. We focus on responsive layouts, user experience, speed and SEO basics.'
-  },
-  {
-    keys: ['responsive', 'mobile friendly', 'mobile responsive'],
-    answer: '📱 Responsive design means a website automatically adapts to mobile phones, tablets and desktop screens.'
-  },
-  {
-    keys: ['landing page', 'landing pages'],
-    answer: '🎯 A landing page is a focused webpage designed to get one main action, such as a lead, signup, booking or purchase.'
-  },
-  {
-    keys: ['ecommerce', 'e commerce', 'online store', 'online shop'],
-    answer: '🛒 An e-commerce website lets customers browse products, add items to a cart and place orders. Payment, shipping, coupons and admin tools can be integrated.'
-  },
-  {
-    keys: ['domain', 'domain name'],
-    answer: '🌍 A domain is your website address, such as example.com. It helps people find your website online.'
-  },
-  {
-    keys: ['hosting', 'web hosting', 'server'],
-    answer: '🖥️ Hosting stores your website files on a server so people can access your website online.'
-  },
-  {
-    keys: ['wordpress', 'cms', 'admin dashboard'],
-    answer: '⚙️ A CMS or admin dashboard lets you manage website content, products, orders or other information without editing every page manually.'
-  },
-  {
-    keys: ['seo', 'search engine optimization', 'google ranking', 'rank on google'],
-    answer: '🔎 SEO helps search engines understand your website. It includes useful content, page titles, technical accessibility, relevant links and good page experience. Rankings are never guaranteed.'
-  },
-  {
-    keys: ['ssl', 'https', 'website security'],
-    answer: '🔐 HTTPS uses an SSL/TLS certificate to encrypt the connection between visitors and your website. It is an important part of website security.'
-  },
-  {
-    keys: ['ai chatbot', 'website chatbot', 'chatbot', 'customer support bot'],
-    answer: '🤖 A chatbot can answer common questions, collect leads and guide customers. More advanced AI chatbots can use your business information to answer questions more flexibly.'
-  },
-  {
-    keys: ['ai automation', 'business automation', 'workflow automation', 'automation'],
-    answer: '⚡ AI automation combines AI with workflows to reduce repetitive work, such as sorting enquiries, drafting replies, extracting information or updating business systems.'
-  },
-  {
-    keys: ['zapier', 'make.com', 'make automation'],
-    answer: '🔗 Zapier and Make connect apps and automate workflows. For example, a website lead can be sent to a spreadsheet or CRM automatically.'
-  },
-  {
-    keys: ['api', 'api integration', 'integration'],
-    answer: '🔌 An API lets software systems exchange data. APIs can connect websites or chatbots with payment systems, CRMs, calendars and other services.'
-  },
-  {
-    keys: ['crm', 'lead management'],
-    answer: '📋 A CRM helps businesses organize leads, customer details, follow-ups and sales activity in one place.'
-  },
-  {
-    keys: ['mobile app', 'mobile application', 'android app', 'ios app'],
-    answer: '📱 We plan and develop mobile apps for Android and iOS. The right technology depends on your features, timeline, budget and maintenance needs.'
-  },
-  {
-    keys: ['flutter', 'react native', 'cross platform'],
-    answer: '🛠️ Flutter and React Native can build apps for Android and iOS from a shared codebase. The best choice depends on project requirements and developer expertise.'
-  },
-  {
-    keys: ['push notification', 'push notifications'],
-    answer: '🔔 Push notifications send updates to users, such as order status, reminders, offers or important app alerts, subject to user permissions.'
-  },
-  {
-    keys: ['digital marketing', 'online marketing', 'marketing strategy'],
-    answer: '📈 Digital marketing can include SEO, Google Ads, Meta Ads, social media, content and email campaigns. The right mix depends on your audience and goals.'
-  },
-  {
-    keys: ['google ads', 'ppc', 'paid ads'],
-    answer: '🎯 Google Ads can show your business in relevant search results and other placements. Results depend on targeting, competition, landing pages and campaign budget.'
-  },
-  {
-    keys: ['meta ads', 'facebook ads', 'instagram ads'],
-    answer: '📣 Meta Ads can reach audiences on Facebook and Instagram. Campaigns can aim for leads, website visits, purchases or brand awareness.'
-  },
-  {
-    keys: ['social media', 'instagram marketing', 'facebook marketing'],
-    answer: '📱 Social media marketing uses content, community engagement and campaigns to build awareness and connect with potential customers.'
-  },
-  {
-    keys: ['content marketing', 'blog writing', 'blogging'],
-    answer: '✍️ Content marketing uses helpful content, such as articles, guides, videos and posts, to answer customer questions and build trust.'
-  },
-  {
-    keys: ['analytics', 'website traffic', 'conversion rate'],
-    answer: '📊 Analytics help track visitors, traffic sources and actions. Conversion rate measures the percentage of visitors who complete a desired action.'
-  },
-  {
-    keys: ['timeline', 'delivery time', 'how long', 'development time'],
-    answer: '⏱️ Timelines depend on scope. A basic website may take a few weeks, while complex apps and automations can take longer. We confirm the schedule after discussing requirements.'
-  },
-  {
-    keys: ['portfolio', 'previous work', 'past projects', 'examples'],
-    answer: '🏫 This website is only for Smart Campus, our school system. Book a free demo at your school and we will show the full system on a phone.'
-  },
-  {
-    keys: ['maintenance', 'website update', 'website support'],
-    answer: '🔧 Website maintenance can include updates, backups, bug fixes, security checks and performance monitoring. The exact support depends on your chosen plan.'
-  },
-  {
-    keys: ['contact', 'phone number', 'email address', 'whatsapp'],
-    answer: '📞 Call or WhatsApp us at +91 76175 55488 or +91 81268 12317. Email hello@thedigitalwork.in to discuss your project.'
-  },
-  {
-    keys: ['location', 'address', 'office', 'agra'],
-    answer: '📍 Near Delhi Public School, Agra – 282001, U.P., India. We also work remotely with clients across India and other countries.'
-  }
-];
-
-
-/* Expanded agency FAQ knowledge: website, software, AI, marketing and common business workflows. */
-botKnowledge = botKnowledge.concat([
-{keys:['salon software','salon management','beauty parlour software','beauty salon app'],answer:'💇 Salon management software can handle appointment booking, customer profiles, services/prices, staff schedules, billing, payments, reminders and reports. Aapko booking, billing, ya all-in-one system chahiye?'},
-{keys:['salon appointment','salon booking','parlour booking'],answer:'📅 Salon booking system services, staff availability, time slots, customer details, confirmations and reminders manage kar sakta hai. Booking customer khud karega, staff karega, ya WhatsApp se bhi?'},
-{keys:['salon billing','salon invoice','salon payment'],answer:'🧾 Salon billing mein service/product bills, discounts, payment methods, receipts and daily sales reports ho sakte hain. Sirf billing chahiye ya appointments aur inventory bhi?'},
-{keys:['salon inventory','salon stock','beauty product stock'],answer:'📦 Salon inventory mein products ka stock, stock-in/out and low-stock alerts track ho sakte hain. Kya salon products retail mein bhi sell karta hai?'},
-{keys:['salon ai','ai for salon','salon chatbot','salon whatsapp'],answer:'🤖 Salon AI assistant services/prices ke FAQs answer, appointment requests collect, timings/location share aur enquiries staff tak bhej sakta hai. Website chat chahiye ya WhatsApp par bhi?'},
-{keys:['gym software','gym members','gym attendance','gym fees','gym management'],answer:'🏋️ Gym software member registration, check-in/attendance, membership plans/expiry, fee dues, payment history, reminders, trainer schedules and reports manage kar sakta hai. Aapko all-in-one chahiye ya entry/fees se shuru karein?'},
-{keys:['clinic software','clinic management','patient management','doctor appointment'],answer:'🩺 Clinic system appointments, patient records, doctor schedules, visit history, invoices and reminders manage kar sakta hai. Sensitive patient data ke liye privacy and access controls plan karne honge. Booking, records ya billing mein se kya chahiye?'},
-{keys:['restaurant software','restaurant management','restaurant ordering','table booking'],answer:'🍽️ Restaurant system menu, table reservations, takeaway/delivery orders, order status, billing and sales reports manage kar sakta hai. Dine-in, takeaway, delivery ya teeno?'},
-{keys:['school software','coaching software','student management','academy management'],answer:'🎓 Coaching/school software student records, attendance, fees, batches, timetable, notices and reports manage kar sakta hai. Online classes chahiye ya institute management?'},
-{keys:['property website','property listing','real estate software','real estate website'],answer:'🏠 Property website listings, photos, filters, location, enquiry forms and admin listing management support kar sakti hai. Sell, rent, ya dono?'},
-{keys:['travel website','travel agency software','tour booking','trip booking'],answer:'✈️ Travel website packages, itineraries, booking/enquiry forms and admin package management dikha sakti hai. Online payments chahiye ya WhatsApp enquiries?'},
-{keys:['portfolio website','personal website','freelancer website'],answer:'🎨 Portfolio website work samples, services, testimonials and contact links showcase kar sakti hai. Aapko client enquiries chahiye ya direct online selling bhi?'},
-{keys:['website features','website mein kya','website me kya','website banane ke liye'],answer:'🌐 Business website mein Home, About, Services/Products, gallery/portfolio, reviews, contact form, WhatsApp, mobile-friendly layout, SEO basics and analytics ho sakte hain. Login, payments, booking ya admin panel bhi chahiye?'},
-{keys:['website redesign','redesign website','website look old'],answer:'✨ Existing website ka redesign karke visual design, mobile layout, navigation, speed and enquiry flow improve kar sakte hain. Current URL aur main problem share karein.'},
-{keys:['website slow','site slow','website speed','page speed'],answer:'⚡ Slow website ka reason large images, scripts, hosting or backend queries ho sakta hai. URL share karein aur batayein issue mobile par hai ya desktop par.'},
-{keys:['website hacked','malware','security issue'],answer:'🔐 Suspected hack mein hosting/Git access secure karein, passwords/tokens rotate karein, backup preserve karein and suspicious changes investigate karein. URL/error share karein; passwords ya secret keys mat bhejein.'},
-{keys:['website backup','backup restore','restore website'],answer:'💾 Backup plan mein website files, database and configuration ke regular backups aur restore test shamil hone chahiye. Aapki site kis platform/hosting par hai?'},
-{keys:['website migration','move website','change hosting','migrate hosting'],answer:'🚚 Migration mein files, database, DNS, SSL, redirects and email settings carefully move karte hain. Current aur target hosting bata dein.'},
-{keys:['google not showing','search console','indexing issue','website not indexed'],answer:'🔎 Google indexing ke liye robots.txt, noindex, sitemap, Search Console and page accessibility check karte hain. URL share karein; ranking/indexing guarantee nahi hoti.'},
-{keys:['google business profile','google maps listing','local seo'],answer:'📍 Local SEO mein Google Business Profile, correct hours/address, reviews, local pages and consistent business details important hain. Business kis city/area mein hai?'},
-{keys:['contact form','form not working','enquiry form'],answer:'📨 Contact form mein validation, spam protection, clear success/error messages and reliable email/CRM delivery check karte hain. URL aur submit karne par kya hota hai bata dein.'},
-{keys:['whatsapp button','whatsapp link','click to whatsapp'],answer:'💬 Click-to-WhatsApp button customer ke phone par chat open kar sakta hai, optionally prefilled message ke saath. Automated replies ke liye alag WhatsApp Business/API setup chahiye.'},
-{keys:['online booking','appointment booking','booking calendar'],answer:'📅 Booking system slots, service/staff selection, customer details, confirmations, cancellations and reminders manage kar sakta hai. Online payment bhi chahiye?'},
-{keys:['subscription website','membership website','recurring payment'],answer:'🔁 Subscription site paid plans, access permissions, renewals and cancellations support kar sakti hai. Recurring billing provider availability pehle confirm karni hogi.'},
-{keys:['user login','signup','sign up','user account'],answer:'🔑 Login/signup mein secure authentication, password reset, profiles and role-based access plan kar sakte hain. User ko login ke baad kya karna hai?'},
-{keys:['admin panel','admin dashboard','manage website myself'],answer:'⚙️ Admin panel se content, products, bookings, users, enquiries and reports manage ho sakte hain. Aapko kaun-si cheezein khud edit karni hain?'},
-{keys:['database','save customer data','store data'],answer:'🗄️ Database customers, bookings, orders and payments jaise structured records store karta hai. Kaunsa data save karna hai aur kitne users honge?'},
-{keys:['razorpay','paypal','stripe','upi payment','payment integration'],answer:'💳 Payment integration provider, business eligibility and currency par depend karti hai. UPI/cards/netbanking, international payments ya subscription mein se kya chahiye?'},
-{keys:['delivery app','food delivery app','marketplace app'],answer:'📦 Delivery/marketplace system customer ordering, admin dashboard, order status, notifications and payments support kar sakta hai. Vendors/delivery partners ke liye alag dashboard bhi chahiye?'},
-{keys:['whatsapp chatbot','whatsapp ai','whatsapp business api'],answer:'💬 WhatsApp bot FAQs, lead qualification, booking requests and follow-ups automate kar sakta hai. WhatsApp Business Platform/provider rules and possible messaging charges apply ho sakte hain. Use-case kya hai?'},
-{keys:['how chatbot works','chatbot kaise','chatbot kaam'],answer:'🤖 Rules-based bot predefined keywords/answers use karta hai. Generative AI bot flexible answers ke liye model/backend use karta hai; privacy, security and usage cost plan karni hoti hai.'},
-{keys:['train chatbot','chatbot knowledge base','feed chatbot','chatbot data'],answer:'📚 Chatbot knowledge base mein approved services, prices, FAQs, policies and contact details feed kiye ja sakte hain. Passwords, API keys or sensitive customer data include na karein.'},
-{keys:['lead generation','get more leads','leads for business'],answer:'🎯 Leads ke liye landing pages, enquiry forms, click-to-WhatsApp, local SEO and targeted ads combine ho sakte hain. Business, target location and monthly budget kya hai?'},
-{keys:['email marketing','email automation','newsletter'],answer:'✉️ Email campaigns newsletters, enquiry follow-ups and customer updates bhej sakte hain, with consent and unsubscribe handling. Existing customer list hai ya new subscribers collect karne hain?'},
-{keys:['customer reviews','get reviews','online reputation'],answer:'⭐ Honest review requests and review monitoring workflow set ho sakta hai. Fake or deceptive reviews recommend nahi kiye jaate.'},
-{keys:['google analytics','track visitors','website analytics'],answer:'📊 Analytics traffic sources, page views, enquiries and conversions track kar sakta hai. Sirf visitor count chahiye ya forms/campaign performance bhi?'},
-{keys:['free hosting','free domain','hosting free'],answer:'💡 Static sites free hosting tiers par chal sakti hain, lekin custom domain, email, database and server functions ki limits alag hoti hain. Login/database bhi chahiye?'},
-{keys:['source code','github','website ownership'],answer:'🧑‍💻 Project handover mein repository/code access, domain/hosting ownership, credentials transfer and documentation scope clear kar sakte hain. Existing site handover chahiye ya new project?'},
-{keys:['mobile testing','responsive testing','mobile friendly'],answer:'📱 Mobile testing mein layout, buttons, navigation, forms, touch interactions and browser compatibility check hote hain. Actual device testing tabhi confirm hogi jab real device/browser par ki jaaye.'},
-{keys:['debug website','website issue','fix a bug'],answer:'🛠️ Bug diagnose karne ke liye URL, exact steps, expected vs actual result and error screenshot share karein. Passwords/API keys share na karein.'},
-{keys:['after launch support','post launch support','website support plan'],answer:'🤝 Post-launch support mein bug fixes, updates, backups, security checks and improvements shamil ho sakte hain. Occasional fixes chahiye ya monthly maintenance?'},
-{keys:['development process','project process','how to start project'],answer:'🧭 Process: requirements, scope/estimate, design, development, testing, launch and handover. Pehle business aur main goal bata dein; baaki details step-by-step clear kar lenge.'},
-{keys:['guarantee ranking','guaranteed results','guarantee leads'],answer:'📈 SEO rankings, ad results or lead volume guarantee nahi kiye ja sakte. Measurable goals, transparent reporting and optimization plan kar sakte hain.'},
-{keys:['do you use ai','is this real ai','is chatbot ai'],answer:'🤖 Website ka current chatbot configured rules/Q&A use karta hai; ise full generative AI kehna sahi nahi hoga. Real AI integration ke liye secure backend/API, privacy and running cost plan karni hogi.'},
-{keys:['multilingual website','hindi website','language switch'],answer:'🌐 Website English, Hindi or selected languages mein ban sakti hai. Language switch, translated content and SEO structure plan kar sakte hain. Kaun-si languages chahiye?'},
-{keys:['website for salon','salon website','beauty parlour website'],answer:'💇 Salon website services/prices, gallery, stylist profiles, location, opening hours, reviews, WhatsApp and appointment booking show kar sakti hai. Simple website chahiye ya booking/billing system bhi?'},
-{keys:['website for gym','gym website','fitness website'],answer:'🏋️ Gym website memberships, trainer profiles, class schedules, pricing, trial enquiries and location show kar sakti hai. Attendance/fees ke liye management dashboard bhi add ho sakta hai.'},
-{keys:['website for restaurant','restaurant website','food website'],answer:'🍽️ Restaurant website menu, hours, location, table booking, takeaway/delivery links and WhatsApp contact show kar sakti hai. Online ordering/payment chahiye ya menu and enquiries enough hain?'},
-{keys:['website for clinic','clinic website','doctor website'],answer:'🩺 Clinic website services, doctor profiles, hours, location and appointment enquiries show kar sakti hai. Patient records handle karne ke liye extra privacy/security planning chahiye.'},
-{keys:['website for coaching','coaching website','online course website'],answer:'🎓 Coaching website courses, batches, faculty, timetable, enquiry forms and testimonials show kar sakti hai. Payments, student login or recorded lessons bhi chahiye?'},
-{keys:['custom software price','software development price','management software cost'],answer:'🧩 Custom software pricing workflows, user roles, database, integrations, reports and security needs par depend karti hai. Business aur must-have features bata dein to scope estimate kar sakte hain.'},
-{keys:['build my idea','custom project','can you build my idea'],answer:'🧩 Custom websites, web apps, mobile apps, dashboards and automations evaluate kar sakte hain. Feasibility third-party APIs, budget and timeline par depend karegi. Apna idea simple words mein bata dein.'}
-]);
-
-function addMsg(text, type) {
-  var el = document.createElement('div');
-  el.className = 'msg ' + type;
-  el.textContent = text;
-  if(chatMsgs) { chatMsgs.appendChild(el); chatMsgs.scrollTop = chatMsgs.scrollHeight; }
-}
-
-/* TheDigitalWork guided discovery chatbot: English + Hinglish.
-   Only this chatbot logic block is replaced. Existing UI, event listeners and page code stay unchanged.
-   Rules-based helper: guided discovery + practical FAQ answers; not a hosted AI model. */
-var tdwFlow = { step:"idle", project:"", business:"", goal:"", features:"", budget:"", timeline:"", lang:"english" };
-
-function tdwNorm(s) {
-  return String(s || "").toLowerCase().replace(/[’']/g, "'")
-    .replace(/[^a-z0-9\u0900-\u097f₹\s.+-]/gi, " ").replace(/\s+/g, " ").trim();
-}
-function tdwHas(s, list) { return list.some(function (x) { return s.indexOf(x) !== -1; }); }
-function tdwLang(s) {
-  var q = tdwNorm(s);
-  if (tdwHas(q, ["mujhe","chahiye","banani","banana","banwani","banwana","karna hai","meri","mera","batao","btao","kitna","kitne","kharcha","dukaan","dhandha","bhai","sir","kaise","krna","krni","ke liye","hai","hain","nahi","haan"])) return "hinglish";
-  if (tdwHas(q, ["i need","i want","my business","for my","for a","need a","need an","want a","want an","can you","looking for","build a","make a","please","thank you","thanks","online sales","product catalogue","cart","checkout","admin panel","bookings","appointment","what is","how much","how does"])) return "english";
-  var wd=q.split(/\s+/).filter(Boolean);
-  if (wd.length>=3 && /^[a-z0-9 ,.?!']+$/.test(q)) return "english";
-  return "mixed";
-}
-function tdwSetLanguage(input) {
-  var detected = tdwLang(input);
-  if (detected !== "mixed") tdwFlow.lang = detected;
-}
-function tdwAskBusiness() {
-  return tdwFlow.lang === "english"
-    ? "Sure — what business, profession, or idea is this for? For example: a clothing shop, restaurant, clinic, coaching centre, property business, freelancer, or startup."
-    : "Bilkul bhai — ye kis business/profession ke liye hai? Jaise clothing shop, restaurant, clinic, coaching, property business, freelancer ya startup.";
-}
-function tdwAskGoal() {
-  return tdwFlow.lang === "english"
-    ? "What result matters most right now: online sales, more enquiries/leads, bookings, showing your work, or managing orders/customers online?"
-    : "Aapka main goal kya hai — online sales, enquiries/leads badhana, bookings lena, apna work dikhana, ya orders/customers online manage karna?";
-}
-function tdwAskFeatures() {
-  return tdwFlow.lang === "english"
-    ? "Which features are must-haves? For example: product catalogue, cart/payment, booking, login/signup, admin panel, user dashboard, WhatsApp enquiries, or just business information."
-    : "Kaun-se features zaroori hain? Jaise product catalogue, cart/payment, booking, login/signup, admin panel, user dashboard, WhatsApp enquiries, ya sirf business information?";
-}
-function tdwAskBudget() {
-  return tdwFlow.lang === "english"
-    ? "What budget range are you considering: under ₹15k, ₹15k–₹30k, ₹30k–₹60k, ₹60k+, or not sure yet?"
-    : "Budget range kya socha hai: ₹15k se kam, ₹15k–₹30k, ₹30k–₹60k, ₹60k+, ya abhi sure nahi hain?";
-}
-function tdwAskTimeline() {
-  return tdwFlow.lang === "english"
-    ? "When would you like to launch: as soon as possible, within 2–4 weeks, or later? The exact schedule depends on the features."
-    : "Aap launch kab tak chahte hain — jaldi, 2–4 weeks mein, ya baad mein? Exact timeline features par depend karegi.";
-}
-function tdwExtractBusiness(q) {
-  var groups = [
-    [["clothing shop","clothing store","fashion store","garment shop","boutique","kapde ki dukaan","kapdo ki shop","kapdon ki shop"],"clothing shop"],
-    [["restaurant","cafe","café","bakery","tiffin","cloud kitchen","dhaba","food business"],"restaurant / food business"],
-    [["doctor","clinic","dentist","hospital","physio","medical"],"clinic / healthcare"],
-    [["coaching","tuition","academy","school","college","institute","classes"],"coaching / education"],
-    [["property dealer","real estate","property business","builder","broker","flats","plots"],"real estate / property"],
-    [["freelancer","photographer","designer","developer","consultant","artist","creator"],"freelancer / personal brand"],
-    [["travel agency","travel agent","tour operator","tourism","cab service","taxi service"],"travel business"],
-    [["salon","beauty parlour","beauty parlor","parlour","parlor","spa","barber","makeup artist","hair salon","beauty studio","makeover","nail salon","lash studio","bridal makeup","mehndi"],"salon / beauty services"],
-    [["gym","fitness centre","fitness center","yoga studio","personal trainer","pilates","zumba","crossfit","martial arts"],"gym / fitness"],
-    [["manufacturer","manufacturing","factory","wholesale","supplier","export business"],"manufacturing / B2B"],
-    [["ngo","charity","trust","nonprofit","foundation"],"NGO / nonprofit"],
-    [["startup","saas","software product","marketplace","app idea"],"startup / digital product"],
-    [["cafe","coffee shop","tea shop","chai shop","bakery","cake shop","sweet shop","mithai shop","confectionery","cloud kitchen","tiffin service","catering","food truck","juice shop","restaurant","dhaba","pizzeria","fast food"],"cafe / restaurant / food business"],
-    [["beauty parlour","beauty parlor","beauty salon","makeover studio","makeup artist","bridal makeup","mehndi artist","nail salon","lash studio","hair stylist","barber shop","skin clinic","aesthetic clinic","spa"],"beauty / salon / spa"],
-    [["fitness studio","fitness centre","fitness center","yoga studio","pilates","zumba","martial arts","boxing gym","sports academy","personal trainer","crossfit","dance studio"],"fitness / wellness business"],
-    [["dental clinic","dentist","physiotherapy","physio clinic","pathology lab","diagnostic centre","diagnostic center","radiology","eye clinic","optician","optical shop","pharmacy","medical store","veterinary clinic","vet clinic","therapist"],"healthcare / clinic business"],
-    [["boutique","shoe shop","footwear shop","jewellery shop","jewelry shop","watch shop","cosmetic shop","perfume shop","gift shop","toy shop","book shop","stationery shop","mobile shop","electronics shop","furniture shop","hardware shop","grocery shop","kirana","supermarket","retail store"],"retail / local shop"],
-    [["tailor","tailoring shop","printing shop","print shop","florist","flower shop","plant nursery","pet shop","pet grooming","laundry","dry cleaner","car wash","auto detailing","bike repair","car repair","garage","mechanic","tyre shop","tire shop","car dealer","driving school"],"local service / retail business"],
-    [["realtor","estate agent","interior designer","interior design","architect","home renovation","civil contractor","plumber","electrician","pest control","cleaning service","home cleaning","security agency","facility management","moving company","packers and movers"],"property / home services"],
-    [["hotel","resort","homestay","guest house","hostel","serviced apartment","vacation rental","airbnb host","tour guide","tour company","car rental","bike rental","event planner","event management","wedding planner","banquet hall","party venue"],"hospitality / travel / events"],
-    [["daycare","preschool","kindergarten","training institute","language school","music teacher","music school","dance school","online tutor","course creator","e-learning","online course"],"education / training business"],
-    [["accountant","accounting firm","chartered accountant","ca firm","tax consultant","law firm","lawyer","advocate","legal consultant","consultancy","business consultant","hr consultant","recruitment agency","staffing agency","career coach","immigration consultant","visa consultant","insurance agent","financial advisor"],"professional services"],
-    [["videographer","video production","film production","influencer","podcast studio","advertising agency","graphic designer","web agency","writer","musician","dj service"],"creative / professional business"],
-    [["distributor","exporter","importer","trading company","industrial business","logistics company","freight forwarder","shipping company","fleet management","transport company","courier service","delivery company"],"B2B / logistics business"],
-    [["non-profit","community group","religious organization","mosque","temple","church","association","sports club","membership organization"],"organization / community"],
-    [["international client","foreign client","overseas client","global client","client from usa","client from uk","client from canada","client from australia","client from uae"],"international / overseas business"]
-  ];
-  for (var i=0;i<groups.length;i++) {
-    if (tdwHas(q, groups[i][0])) return groups[i][1];
-  }
-  return "";
-}
-function tdwRecommend() {
-  var b=tdwNorm(tdwFlow.business), g=tdwNorm(tdwFlow.goal), f=tdwNorm(tdwFlow.features);
-  var type="Business website", why="It explains your services, builds trust, and helps customers contact you.";
-  var features="Home, About, Services, testimonials/portfolio, Contact and WhatsApp enquiry.";
-
-  if (tdwFlow.project === "software") {
-    if (tdwHas(b,["gym","fitness"]) || tdwHas(g,["gym entry","gym management","member check in","attendance"])) {
-      type="Gym Management Web App / Software";
-      why="A single dashboard can help staff register members, record daily entry/attendance, track membership validity and fees due, and find member records quickly. A mobile-friendly web app can work on the gym's existing phones/tablets; QR scanning or a separate member app can be added if needed.";
-      features="Member profiles; daily check-in and attendance history; membership plans/expiry; fee/payment records and due reminders; staff/admin login; search and attendance reports. QR/ID entry can be added after confirming the access workflow.";
-    } else if (tdwHas(g,["booking","appointment","reservation"])) {
-      type="Booking & scheduling management software";
-      why="It centralizes available slots, customer details, bookings, status updates and reminders.";
-      features="Calendar/time slots, customer records, staff access, booking status, reminders and admin reports.";
-    } else if (tdwHas(g,["inventory","stock","warehouse"])) {
-      type="Inventory / stock management software";
-      why="It tracks stock movement and can reduce manual spreadsheet errors.";
-      features="Product catalogue, stock-in/out, low-stock alerts, suppliers, reports and role-based access.";
-    } else {
-      type="Custom business management web app";
-      why="Your workflow needs structured records and actions, so a mobile-friendly app with a backend and database is a better fit than a brochure website.";
-      features="Secure login, structured records, search/filter, dashboard, role-based access, reports and only the integrations needed for the workflow.";
-    }
-    if (tdwHas(f,["online sales","ecommerce","cart","checkout","multiple sellers","marketplace"])) {
-      type="E-commerce app / online ordering system";
-      why="Customers need to browse products and place orders while the business manages products and fulfilment.";
-      features="Product catalogue, cart/checkout, payment or COD, order tracking and admin product/order management.";
-    }
-    if (tdwFlow.lang !== "english" && type === "Gym Management Web App / Software") {
-      why="Ek dashboard se staff members register kar sakta hai, rozana entry/attendance mark kar sakta hai, membership expiry aur fees due track kar sakta hai. Mobile-friendly web app gym ke existing phone/tablet par chal sakti hai; QR/ID scanning zaroorat ho to add kar sakte hain.";
-      features="Member registration/profile; daily check-in aur attendance history; membership plans/expiry; fees/payment records aur due reminders; staff/admin login; member search aur reports. QR/ID entry ka workflow pehle confirm karenge.";
-    } else if (tdwFlow.lang !== "english" && type === "Booking & scheduling management software") {
-      why="Ye available slots, customer details, bookings, status aur reminders ek jagah manage karta hai.";
-      features="Calendar/time slots, customer records, staff access, booking status, reminders aur admin reports.";
-    } else if (tdwFlow.lang !== "english" && type === "Inventory / stock management software") {
-      why="Isse stock movement track hota hai aur manual spreadsheet errors kam ho sakte hain.";
-      features="Product list, stock in/out, low-stock alerts, suppliers, reports aur role-based access.";
-    } else if (tdwFlow.lang !== "english" && type === "Custom business management web app") {
-      why="Aapke workflow mein records aur actions manage karne hain, isliye backend aur database ke saath mobile-friendly app brochure website se behtar fit hai.";
-      features="Secure login, records, search/filter, dashboard, user roles, reports aur sirf required integrations.";
-    }
-    return (tdwFlow.lang==="english" ? "Based on your requirements, I'd recommend: " : "Aapki requirements ke hisaab se meri recommendation hai: ")+type+".\n\n"+why+"\n\n"+(tdwFlow.lang==="english" ? "A practical first version could include: " : "Pehle version mein: ")+features+"\n\n"+(tdwFlow.lang==="english" ? "Does this fit your workflow, or is there a must-have feature to add?" : "Kya ye aapke workflow ke liye sahi hai, ya koi must-have feature add karna hai?");
-  }
-  if (tdwFlow.project === "automation") {
-    if (tdwHas(g,["lead","follow up","follow-up","enquiry","enquiries","whatsapp"])) {
-      type="Lead capture & follow-up automation";
-      why="New enquiries can be collected, qualified, assigned and followed up more consistently instead of relying on memory.";
-      features="Website/WhatsApp/form capture, qualifying questions, CRM or spreadsheet sync, reminders, status tracking and human hand-off.";
-    } else if (tdwHas(g,["faq","questions","support","customer","chatbot"])) {
-      type="AI customer-support chatbot";
-      why="A business-trained assistant can answer approved FAQs, collect important details and hand unclear questions to a person.";
-      features="Business FAQ knowledge base, website chat, optional WhatsApp integration, lead capture, safe fallback and human escalation.";
-    } else {
-      type="Workflow automation tailored to your process";
-      why="Automating a clearly defined repetitive workflow can reduce copy-paste work and missed follow-ups.";
-      features="Trigger/action mapping, required integrations, validation, error alerts, logs and a manual fallback for failures.";
-    }
-    if (tdwFlow.lang !== "english") {
-      if (type === "Lead capture & follow-up automation") {
-        why="Nayi enquiries ek jagah collect aur qualify ho sakti hain, assign ki ja sakti hain aur unka follow-up time par ho sakta hai.";
-        features="Website/WhatsApp/form se leads capture, qualifying questions, CRM ya spreadsheet sync, reminders, status tracking aur zaroorat par human hand-off.";
-      } else if (type === "AI customer-support chatbot") {
-        why="Business ke approved FAQs ke jawab de sakta hai, important details collect kar sakta hai aur unclear sawalon ko human team tak bhej sakta hai.";
-        features="Business FAQ knowledge base, website chat, optional WhatsApp integration, lead capture, safe fallback aur human hand-off.";
-      } else {
-        why="Clearly defined repetitive task automate karne se copy-paste kaam aur missed follow-ups kam ho sakte hain.";
-        features="Trigger/action flow, required integrations, validation, error alerts, logs aur failures ke liye manual fallback.";
-      }
-    }
-    return (tdwFlow.lang==="english" ? "I'd recommend: " : "Meri recommendation hai: ")+type+".\n\n"+why+"\n\n"+(tdwFlow.lang==="english" ? "Possible first scope: " : "Pehle version mein: ")+features+"\n\n"+(tdwFlow.lang==="english" ? "What should we automate first?" : "Sabse pehle kaunsa task automate karna hai?");
-  }
-  if (tdwFlow.project === "marketing") {
-    if (tdwHas(g,["google","seo","ranking","search"])) {
-      type="SEO and search visibility plan";
-      why="The plan can improve technical basics and target searches customers actually use. Rankings cannot honestly be guaranteed.";
-      features="Site audit, keyword/topic map, on-page improvements, local SEO if relevant, useful content and reporting.";
-    } else if (tdwHas(g,["ads","campaign","paid"])) {
-      type="Performance marketing campaign";
-      why="Campaigns should target a clear conversion goal, audience, budget and landing page—not impressions alone.";
-      features="Audience/keyword targeting, creative testing, landing page review, conversion tracking and reports. Ad spend is separate.";
-    } else {
-      type="Digital growth plan";
-      why="The best channel mix depends on audience, location, offer and the current sales funnel.";
-      features="Channel audit, audience/offer, content plan, relevant SEO/ads, lead capture and results tracking.";
-    }
-    if (tdwFlow.lang !== "english") {
-      if (type === "SEO and search visibility plan") {
-        why="Is plan se website ke technical basics aur customers ke search terms improve karne par kaam hoga. Google ranking ki guarantee nahi di ja sakti.";
-        features="Site audit, keyword/topic list, on-page improvements, zaroorat par local SEO, useful content aur reporting.";
-      } else if (type === "Performance marketing campaign") {
-        why="Campaign ka focus clear conversion goal, audience, budget aur landing page par hona chahiye—sirf impressions par nahi.";
-        features="Audience/keyword targeting, ad creatives, landing page review, conversion tracking aur reports. Ads ka spend alag hoga.";
-      } else {
-        why="Best marketing channels aapki audience, location, offer aur current sales process par depend karte hain.";
-        features="Channel audit, audience/offer, content plan, relevant SEO/ads, lead capture aur results tracking.";
-      }
-    }
-    return (tdwFlow.lang==="english" ? "I'd recommend: " : "Meri recommendation hai: ")+type+".\n\n"+why+"\n\n"+(tdwFlow.lang==="english" ? "Initial scope: " : "Initial plan: ")+features;
-  }
-
-  if (tdwHas(b,["clothing","fashion","garment","kapde","boutique","cosmetic","jewellery","jewelry","shoes","shop","store","dukaan","retail","product"]) ||
-      tdwHas(g,["online sales","sell online","products","orders","online bech","order lena","sales online","online order"])) {
-    type="E-commerce website / online store";
-    why="Customers can see your products with photos and prices and order themselves - every order reaches you on WhatsApp, so you stop answering 'price kya hai' all day. If you want to test demand first, a small catalogue with WhatsApp ordering is a simpler start.";
-    features="Your products with photos and prices, an order button, online payment or cash-on-delivery, and a simple panel where you see and manage orders.";
-  } else if (tdwHas(b,["restaurant","cafe","café","food","bakery","tiffin","cloud kitchen","dhaba","catering"])) {
-    type="Restaurant / food business website"; why="Customers get your menu, timings and location in one place, with a quick way to order or book a table.";
-    features="Menu, food photos, map, timings, WhatsApp ordering, reviews and optional online payment.";
-  } else if (tdwHas(b,["doctor","clinic","dentist","hospital","therapist","physio","medical","health"])) {
-    type="Healthcare website with appointment requests"; why="Patients get clear treatment information, timings and location, and can request an appointment easily - so your phone stays less crowded.";
-    features="Doctor/team profile, treatments, timings, location, appointment form and click-to-call/WhatsApp. Avoid collecting unnecessary sensitive information.";
-  } else if (tdwHas(b,["coaching","tuition","school","college","institute","academy","course","teacher","training","classes","education"])) {
-    type="Education / coaching website"; why="Students and parents get courses, fees, timings and admission details in one place, and can enquire without visiting or calling again and again.";
-    features="Courses, faculty, timetable, admission/enquiry form, testimonials and optional student login.";
-  } else if (tdwHas(b,["real estate","property","builder","interior","architect","construction","broker","plot","flat","realty"])) {
-    type="Property listing website"; why="Buyers need photos, details, filters, locations and an easy way to enquire or book a visit.";
-    features="Property listings, image galleries, filters, location/project details and enquiry/visit forms.";
-  } else if (tdwHas(b,["freelancer","designer","developer","photographer","artist","creator","consultant","portfolio","writer"])) {
-    type="Portfolio / personal brand website"; why="A curated portfolio demonstrates your work and makes it easy to enquire or book you.";
-    features="Selected work, services, profile, testimonials, case studies and contact/booking.";
-  } else if (tdwHas(b,["travel","tour","tourism","hotel","homestay","cab","taxi","trip","travel agent"])) {
-    type="Travel website with enquiry / booking flow"; why="Visitors need packages, itineraries, dates, inclusions and a quick way to request a quote or reserve a trip.";
-    features="Packages, itineraries, destinations, enquiry/booking form, WhatsApp, reviews and optional payment.";
-  } else if (tdwHas(b,["ngo","charity","trust","nonprofit","foundation","social work"])) {
-    type="NGO / nonprofit website"; why="A mission-focused site can explain impact and guide people to donate, volunteer or contact you.";
-    features="Mission, projects, impact, reports, volunteer form, donation flow and contact.";
-  } else if (tdwHas(b,["manufacturer","manufacturing","factory","wholesale","supplier","export","b2b","industrial"])) {
-    type="B2B company website with quote requests"; why="Business buyers need capability details, product information and a clear way to request a quote.";
-    features="Company profile, catalogue, capabilities, brochure, case studies and quote form.";
-  } else if (tdwHas(b,["salon","spa","beauty","barber","parlour","parlor","makeup","mehndi"])) {
-    type="Salon / beauty service website with booking"; why="Customers can see your services, prices and your work, and book an appointment themselves.";
-    features="Service menu, price list, gallery, location, appointment form and WhatsApp.";
-  } else if (tdwHas(b,["gym","fitness","yoga","trainer","sports","wellness"])) {
-    type="Fitness / gym website"; why="New visitors can see plans, trainers and timings, and contact you to visit or join - more enquiries without extra effort.";
-    features="Plans, trainers, timetable, gallery, enquiry form and optional member login.";
-  } else if (tdwHas(b,["startup","saas","software","platform","marketplace","subscription","community","app idea"])) {
-    type="Product landing page first; full-stack platform if needed"; why="A focused page can validate demand. Accounts, dashboards, stored data and transactions can be added when the workflow is clear.";
-    features="Value proposition, benefits, demo, pricing, waitlist/signup; later authentication, database, roles and admin dashboard.";
-  } else if (tdwHas(g,["ads","campaign","lead generation","enquiries","promote one service","promotion","ad traffic"])) {
-    type="Conversion-focused landing page"; why="This is a single page made for one offer - it explains the offer clearly and pushes the visitor to enquire or order. Best when you run ads.";
-    features="Offer, benefits, reviews/proof, FAQs, enquiry form, WhatsApp action and conversion tracking.";
-  }
-
-  if (tdwHas(g,["booking","bookings","appointment","appointments","reservation","schedule"]) && type==="Business website") {
-    type="Service website with booking system"; why="Customers can pick a service and time themselves, without long back-and-forth messages - it saves your time every day.";
-    features="Service details, booking form, time slots, confirmation messages and optional payment.";
-  }
-  if (tdwHas(f,["login","signup","sign up","user accounts","marketplace","database","subscriptions","multiple users","seller accounts","user dashboard","authentication","member accounts","custom dashboard"])) {
-    type=tdwHas(f,["marketplace","seller accounts","multiple sellers"]) ? "Full-stack marketplace" : "Full-stack web application";
-    why="Accounts, dashboards, roles, stored data and custom workflows need a backend and database—not just a static page.";
-    features="Authentication, roles, database, admin dashboard, core workflow, notifications and payment only if required.";
-  }
-  if (tdwFlow.lang !== "english") {
-    if (type === "E-commerce website / online store") { why="Customer aapke products photo aur rate ke saath khud dekh kar order kar sakega - har order seedha aapke WhatsApp par aayega. 'Price kya hai' ka baar-baar jawab dena khatam. Pehle demand test karni ho to chhoti catalogue aur WhatsApp order se shuru kar sakte hain."; features="Products ki list photo-rate ke saath, order karne ka button, online payment ya cash-on-delivery, aur aapke liye orders dekhne ka simple panel."; }
-    else if (type === "Restaurant / food business website") { why="Customer ko menu, time, jagah aur order/booking ka asaan tareeka ek hi jagah mil jayega."; features="Menu, khane ki photos, map, time, WhatsApp par order, reviews aur chaaho to online payment."; }
-    else if (type === "Healthcare website with appointment requests") { why="Patient ko ilaaj ki jaankari, time aur pata saaf milega aur wo asani se appointment maang sakega - phone ki bheed kam hogi."; features="Doctor ki jaankari, ilaaj/services, time, pata, appointment ka form aur call/WhatsApp button."; }
-    else if (type === "Education / coaching website") { why="Students aur parents ko course, fees, time aur admission ki jaankari ek jagah milegi - baar-baar phone kiye bina enquiry asaan ho jayegi."; features="Courses, teachers, timetable, admission/enquiry form, students ki raay aur chaaho to student login."; }
-    else if (type === "Salon / beauty service website with booking") { why="Customer services, rates aur aapka kaam dekh kar khud appointment book kar sakega."; features="Services ki list rate ke saath, kaam ki photos, pata aur time, appointment form aur WhatsApp button."; }
-    else if (type === "Fitness / gym website") { why="Naye log plans, trainers aur time dekh kar visit ya join ke liye khud sampark kar sakenge - bina extra mehnat ke zyada enquiries."; features="Plans, trainers, timetable, photos, enquiry form aur chaaho to member login."; }
-    else if (type === "Conversion-focused landing page") { why="Ye ek hi offer ke liye bani chhoti si page hai - offer saaf samjhati hai aur visitor ko enquiry ya order ke liye aage badhati hai. Ads chalate hain to sabse kaam ki."; features="Offer ki saaf jaankari, fayde, reviews, aam sawalo ke jawab, enquiry form aur WhatsApp button."; }
-    else if (type === "Service website with booking system") { why="Customer bina lambe message-bazi ke apni seva aur time khud chun sakega - aapka roz ka samay bachega."; features="Services ki jaankari, booking form, time chunne ki suvidha, confirm message aur chaaho to payment."; }
-    else if (type === "Business website") { why="Ye aapke kaam ki jaankari saaf tareeke se dikhayegi, bharosa banayegi aur customer ke liye aap se sampark karna asaan karegi."; features="Home page, aapke kaam aur services ki jaankari, customers ki raay, sampark aur WhatsApp button."; }
-  }
-  var english=tdwFlow.lang==="english";
-  var out=english
-    ? "Based on your answers, I'd recommend: "+type+".\n\nWhy: "+why+"\n\nA practical first version could include: "+features
-    : "Aapki requirements ke hisaab se meri recommendation hai: "+type+".\n\nKyun: "+why+"\n\nPehle version mein ye features rakh sakte hain: "+features;
-  out += english ? "\n\nReference price: \u20B915,000 — only a reference, not the final price. For the final price, connect on WhatsApp or call us." : "\n\nReference price: \u20B915,000 — ye sirf reference hai, final price nahi. Final price ke liye WhatsApp par ya call par connect karein.";
-  out += english ? "\n\nDoes this fit your need? Reply yes to discuss budget/timeline, or tell me what should change." : "\n\nKya ye aapke kaam ke liye sahi hai? Budget/timeline ke liye haan bolein, ya batayein kya change karna hai.";
-  return out;
-}
-function tdwKnownAnswer(q) {
-  if (tdwHas(q, ["what services", "services offered", "services do you offer", "our services", "what do you do", "services"])) {
-    return tdwFlow.lang==="english" ? "TheDigitalWork offers four service areas: website development (business sites, landing pages and e-commerce); AI chatbots & automation (website/WhatsApp chat, lead capture, follow-ups and workflow automation); mobile apps/custom software (apps, dashboards and business systems); and digital marketing (SEO, Google/Meta Ads, social media, content and reporting). Which problem can we solve for you?" : "TheDigitalWork offers four service areas: website development (business sites, landing pages and e-commerce); AI chatbots & automation (website/WhatsApp chat, lead capture, follow-ups and workflow automation); mobile apps/custom software (apps, dashboards and business systems); and digital marketing (SEO, Google/Meta Ads, social media, content and reporting). Aapko kis problem ka solution chahiye?";
-  }
-  if (tdwHas(q, ["gym entry", "gym management", "gym attendance", "gym member", "gym software", "membership expiry", "gym fees", "member check in", "member check-in"])) {
-    return tdwFlow.lang==="english" ? "We can build a custom Gym Management Web App/Software for your gym: member registration, daily entry/check-in, attendance history, membership expiry, fee dues/payment records, staff/admin login and reports. QR/ID scanning is optional. Do you need basic entry/attendance, or fees, plans and reminders as well?" : "Gym ke liye custom Gym Management Web App/Software ban sakta hai: member registration, daily entry/check-in, attendance history, membership expiry, fees due/payment records, staff/admin login and reports. QR/ID scanning optional hai. Aapko basic entry/attendance chahiye ya fees, plans aur reminders bhi manage karne hain?";
-  }
-  if (tdwHas(q, ["inventory software", "stock management", "inventory management"])) {
-    return tdwFlow.lang==="english" ? "Inventory software can track products, stock in/out, low-stock alerts, suppliers and reports. Do you need it for a single shop, or multiple branches/users too?" : "Inventory software products, stock-in/out, low-stock alerts, suppliers and reports track kar sakta hai. Single shop chahiye ya multiple branches/users bhi manage karne hain?";
-  }
-  if (tdwHas(q, ["staff attendance", "employee attendance app"])) {
-    return tdwFlow.lang==="english" ? "A staff attendance system can maintain check-in/out, shifts, attendance history and reports. Will entries happen by mobile, by QR/ID, or will the admin mark them manually?" : "Staff attendance system check-in/out, shifts, attendance history and reports maintain kar sakta hai. Entry mobile se hogi, QR/ID se, ya admin manually mark karega?";
-  }
-  if (tdwHas(q, ["booking system", "appointment software", "booking management"])) {
-    return tdwFlow.lang==="english" ? "Booking software can manage services, available slots, customer details, booking status and reminders. Which business is it for - clinic, salon, gym, travel, or something else?" : "Booking software services, available slots, customer details, booking status and reminders manage kar sakta hai. Kis business ke liye chahiye—clinic, salon, gym, travel ya kuch aur?";
-  }
-  if (tdwHas(q, ["whatsapp bot", "whatsapp automation"])) {
-    return tdwFlow.lang==="english" ? "WhatsApp automation can help with incoming questions, lead capture, booking confirmations and follow-ups. The exact setup needs WhatsApp Business/API access, and provider rules have to be checked. What is your workflow?" : "WhatsApp automation incoming questions, lead capture, booking confirmations and follow-ups mein help kar sakti hai. Exact setup ke liye WhatsApp Business/API access and provider rules check karne honge. Aapka workflow kya hai?";
-  }
-  var rows = [
-    {keys:["website not working","site not working","website down","site down","website error","page not opening"],answer:"Chaliye issue diagnose karte hain. Exact error kya hai—blank page, 404, server error, SSL warning, ya sirf mobile par issue? URL aur screenshot share karein; bina details ke guess nahi karunga.",en:"Let's diagnose the issue. What is the exact error - blank page, 404, server error, SSL warning, or is it only on mobile? Please share the URL and a screenshot; I won't guess without details."},
-    {keys:["website price","website cost","web design price","website kitne","website kitne ki","banane ka price","banwane ka kharcha","banane ka kharcha","website banane ka price"],answer:"Website projects ke liye ₹15,000 sirf reference price hai, final price nahi. Final price ke liye WhatsApp par ya call par connect karein.",en:"Website projects: ₹15,000 is only a reference price, not the final price. For the final price, connect on WhatsApp or call us."},
-    {keys:["chatbot price","ai chatbot price","bot price","bot kitne","bot ka price","bot ki cost","bot cost"],answer:"AI chatbot projects ₹20,000 se start hote hain — ye sirf reference price hai, final price nahi. Final price ke liye WhatsApp par ya call par connect karein.",en:"AI chatbot projects start at ₹20,000 — only a reference price, not the final price. For the final price, connect on WhatsApp or call us."},
-    {keys:["app price","mobile app price","app cost"],answer:"Mobile app projects ₹50,000 se start hote hain — ye sirf reference price hai, final price nahi. Final price ke liye WhatsApp par ya call par connect karein.",en:"Mobile app projects start at ₹50,000 — only a reference price, not the final price. For the final price, connect on WhatsApp or call us."},
-    {keys:["marketing price","digital marketing price","ads cost"],answer:"Digital marketing packages ₹10,000/month se start hote hain — ye sirf reference price hai, final price nahi. Final price ke liye WhatsApp par ya call par connect karein.",en:"Digital marketing packages start at ₹10,000/month — only a reference price, not the final price. For the final price, connect on WhatsApp or call us."},
-    {keys:["how to pay","how do i pay","an advance","any advance","pay kaise","advance payment","advance kitna","advance dena","advance lagega","advance hota","kitna advance","payment kaise","payment process","payment terms","payment method","payment structure","paise kaise","installment","kist"],answer:"Payment ka tareeka simple hai - project confirm hone par kaam ek advance se shuru hota hai aur baaki payment milestones ke hisaab se hoti hai. Exact structure scope fix hote hi estimate me pehle se saaf likh diya jata hai - koi chhupa charge nahi. Payment UPI ya bank transfer se ho jata hai. Aap kis service ke liye payment structure janna chahte hain?",en:"Payments are simple - work starts with an advance once the project is confirmed, and the rest is paid in milestones as the work progresses. The exact structure is written clearly in the estimate before we begin, with no hidden charges. We accept UPI and bank transfer. Which service are you asking about?"},
-    {keys:["price","pricing","cost","budget","kitne","kitna","kharcha","charges","rate","quote","quotation","fees","how much"],answer:"Reference prices sirf reference hain, final price nahi: website ₹15,000, AI chatbot ₹20,000, mobile app ₹50,000, digital marketing ₹10,000/month. Final price ke liye WhatsApp par ya call par connect karein.",en:"Reference prices are only a reference, not the final price: websites ₹15,000, AI chatbots ₹20,000, mobile apps ₹50,000, digital marketing ₹10,000/month. For the final price, connect on WhatsApp or call us."},
-    {keys:["landing page"],answer:"Landing page ek focused page hota hai jo enquiry, booking, signup ya sale jaise ek main action par focus karta hai. Ads ya ek specific offer ke liye useful ho sakta hai. Aap kya promote kar rahe hain?",en:"A landing page is a focused page built around one main action - an enquiry, booking, signup or sale. It works well for ads or a specific offer. What are you promoting?"},
-    {keys:["ecommerce","e-commerce","online store","online shop","cart","checkout"],answer:"E-commerce store products, cart, checkout, payment/COD, order management and admin panel support kar sakta hai. Aap kitne products sell karna chahte hain aur payment online chahiye?",en:"An e-commerce store can support products, cart, checkout, payment/COD, order management and an admin panel. How many products do you plan to sell, and do you need online payments?"},
-    {keys:["seo","google ranking","rank on google","google par rank","search engine"],answer:"SEO mein useful content, page titles, technical accessibility, site speed and relevant links shamil hain. Ranking guarantee nahi hoti. Aap local customers target kar rahe hain ya India-wide?",en:"SEO includes useful content, page titles, technical accessibility, site speed and relevant links. Rankings are never guaranteed. Are you targeting local customers or all of India?"},
-    {keys:["domain","domain name"],answer:"Domain aapki website ka address hota hai, jaise example.com. Kya aapke paas domain pehle se hai ya naya register karna hai?",en:"A domain is your website's address, like example.com. Do you already have a domain, or do you need a new one registered?"},
-    {keys:["hosting","web hosting"],answer:"Hosting website ko online serve karne ke liye server provide karti hai. Best choice traffic, backend needs and budget par depend karti hai. Kya login/database bhi chahiye?",en:"Hosting provides the server that serves your website online. The best choice depends on traffic, backend needs and budget. Do you also need login/database features?"},
-    {keys:["wordpress","cms","admin dashboard"],answer:"CMS/admin dashboard se aap content, products, orders ya enquiries update kar sakte hain bina har baar code edit kiye. Aapko kya manage karna hai?",en:"A CMS/admin dashboard lets you update content, products, orders or enquiries without editing code each time. What do you need to manage?"},
-    {keys:["ssl","https","website security","secure website"],answer:"HTTPS/TLS visitor aur website ke beech connection encrypt karta hai. Updates, access control, backups and safe data handling bhi important hain.",en:"HTTPS/TLS encrypts the connection between the visitor and your website. Updates, access control, backups and safe data handling matter too."},
-    {keys:["ai chatbot","website chatbot","chatbot","customer support bot","bot chahiye","chat bot","bot banwana","bot banana","bot lagana"],answer:"Chatbot common questions answer kar sakta hai, leads collect kar sakta hai aur visitors guide kar sakta hai. Rules-based bot configured questions tak limited hota hai; flexible answers ke liye AI backend chahiye. Aapko FAQ bot chahiye ya lead qualification bhi?",en:"A chatbot can answer common questions, collect leads and guide visitors. A rules-based bot is limited to configured questions; flexible answers need an AI backend. Do you want an FAQ bot, or lead qualification as well?"},
-    {keys:["automation","workflow automation","ai automation","zapier","make.com"],answer:"Automation repetitive work reduce kar sakti hai—enquiries spreadsheet/CRM mein bhejna, reminders, follow-ups, reports ya lead sorting. Aap kaunsa task baar-baar manually karte hain?",en:"Automation can reduce repetitive work - sending enquiries to a spreadsheet/CRM, reminders, follow-ups, reports or lead sorting. Which task do you repeat manually again and again?"},
-    {keys:["api","api integration","integration"],answer:"API systems ko data exchange karne deti hai—jaise website ko payment gateway, CRM, calendar ya inventory se connect karna. Kaun-si services connect karni hain?",en:"APIs let systems exchange data - for example connecting your website to a payment gateway, CRM, calendar or inventory. Which services do you need connected?"},
-    {keys:["crm","lead management","follow up"],answer:"CRM leads, customer details, follow-ups and sales pipeline organize karta hai. Aap enquiries WhatsApp, spreadsheet ya kisi tool mein manage karte hain?",en:"A CRM organises leads, customer details, follow-ups and your sales pipeline. Do you currently manage enquiries on WhatsApp, in a spreadsheet, or in a tool?"},
-    {keys:["mobile app","mobile application","android app","ios app"],answer:"App ka suitable design use-case par depend karta hai—booking, delivery, learning, marketplace ya internal business management. App se users ko kya karna chahiye?",en:"The right app design depends on the use case - booking, delivery, learning, marketplace, or internal business management. What should users be able to do in the app?"},
-    {keys:["digital marketing","online marketing","marketing strategy"],answer:"Digital marketing mein SEO, Google/Meta Ads, social content, email and WhatsApp campaigns shamil ho sakte hain. Priority leads, sales, walk-ins ya awareness mein se kya hai?",en:"Digital marketing can include SEO, Google/Meta Ads, social content, email and WhatsApp campaigns. What is your priority - leads, sales, walk-ins, or awareness?"},
-    {keys:["google ads","ppc","paid ads"],answer:"Google Ads ka result targeting, competition, setup and landing page par depend karta hai. Kya promote karna hai aur kis location mein?",en:"Google Ads results depend on targeting, competition, setup and the landing page. What do you want to promote, and in which location?"},
-    {keys:["meta ads","facebook ads","instagram ads"],answer:"Meta Ads Facebook/Instagram par reach, lead or purchase campaigns ke liye use hote hain. Product/service, location aur goal kya hai?",en:"Meta Ads are used on Facebook/Instagram for reach, lead or purchase campaigns. What is your product/service, location and goal?"},
-    {keys:["social media","instagram marketing","facebook marketing","reels"],answer:"Social media plan audience, content quality and goal par depend karta hai. Aap kis business ke liye content chahte hain—followers, enquiries ya sales?",en:"A social media plan depends on audience, content quality and goal. Which business is the content for - followers, enquiries, or sales?"},
-    {keys:["timeline","delivery time","how long","development time"],answer:"Basic websites usually kuch weeks leti hain; e-commerce, dashboards and custom integrations zyada time le sakte hain. Exact timeline features discuss karne ke baad confirm hoti hai.",en:"Basic websites usually take a few weeks; e-commerce, dashboards and custom integrations can take longer. The exact timeline is confirmed after we discuss the features."},
-    {keys:["portfolio","previous work","past projects","examples"],answer:"Ye website sirf Smart Campus school system ke liye hai. Apne school me free demo book karein, poora system phone par dikha denge.",en:"This website is only for Smart Campus, our school system. Book a free demo at your school and we will show the full system on a phone."},
-    {keys:["maintenance","website update","website support","bug fix"],answer:"Maintenance mein updates, backups, bug fixes, security checks and performance monitoring ho sakta hai. Existing site maintain karwani hai ya specific issue fix karna hai?",en:"Maintenance can include updates, backups, bug fixes, security checks and performance monitoring. Do you need an existing site maintained, or a specific issue fixed?"},
-    {keys:["contact","phone number","email address","whatsapp","team se baat","human","talk to human"],answer:"Project discuss karne ke liye call/WhatsApp: +91 76175 55488 ya +91 81268 12317. Email: hello@thedigitalwork.in.",en:"To discuss your project, call/WhatsApp: +91 76175 55488 or +91 81268 12317. Email: hello@thedigitalwork.in."},
-    {keys:["location","address","office","agra"],answer:"Address: Near Delhi Public School, Agra – 282001, U.P., India. We also work remotely with clients across India and other countries."},
-    {keys:["responsive","mobile friendly","mobile responsive"],answer:"Responsive design website ko phone, tablet and desktop ke screen size ke according adjust karta hai. Hum mobile-first layout plan kar sakte hain.",en:"Responsive design adjusts your website to phone, tablet and desktop screen sizes. We can plan a mobile-first layout for you."},
-    {keys:["static website","static site"],answer:"Static website simple and fast ho sakti hai jab login, database ya frequently updated user data na chahiye. Sirf information dikhani hai ya transactions/data bhi handle karna hai?",en:"A static website can be simple and fast when you don't need login, a database or frequently updated user data. Do you only need to show information, or handle transactions/data too?"},
-    {keys:["dynamic website","web application","full stack","full-stack"],answer:"Full-stack website backend, database, login and custom workflows support karti hai. Ye tab useful hai jab users data save karein, dashboards use karein, ya orders/bookings manage hon. Aapka main workflow kya hai?",en:"A full-stack website supports a backend, database, login and custom workflows. It is useful when users save data, use dashboards, or you manage orders/bookings. What is your main workflow?"},
-    {keys:["payment gateway","online payment"],answer:"Payment integration provider and business requirements par depend karti hai. UPI/cards, COD, subscriptions, ya sirf payment links mein se kya chahiye?",en:"Payment integration depends on the provider and business requirements. Do you need UPI/cards, COD, subscriptions, or just payment links?"},
-    {keys:["privacy policy","terms","refund policy","legal page"],answer:"Legal pages business model, data collection and payment flows ke hisaab se hone chahiye. Main general checklist de sakta hoon; final legal wording professional se review karwana best hai.",en:"Legal pages should match your business model, data collection and payment flows. I can give you a general checklist; getting the final legal wording reviewed by a professional is best."}
-  ];
-
-  // Industry-specific answers: broad local-business coverage plus international client needs.
-  var industryRows = [
-    {keys:["beauty parlour","beauty parlor","beauty salon","makeover studio","makeup artist","bridal makeup","mehndi artist","nail salon","nail studio","lash studio","hair stylist","barber shop","spa business","skin clinic","aesthetic clinic"],answer:"💄 Beauty/salon business ke liye service menu, price list, before-after/gallery, stylist profiles, appointment booking, deposits, reminders, customer history, packages and repeat-visit offers ban sakte hain. Aapko website, booking software, AI/WhatsApp assistant ya marketing chahiye?",en:"For a beauty/salon business we can build a service menu, price list, before-after gallery, stylist profiles, appointment booking, deposits, reminders, customer history, packages and repeat-visit offers. Do you need a website, booking software, an AI/WhatsApp assistant, or marketing?"},
-    {keys:["cafe","coffee shop","tea shop","chai shop","bakery","cake shop","sweet shop","mithai shop","confectionery","cloud kitchen","tiffin service","catering business","food truck","juice shop","restaurant","dhaba","pizzeria","pizza shop","fast food","food business"],answer:"🍽️ Cafe/food business ke liye digital menu, location/hours, table or event booking, takeaway/delivery orders, WhatsApp ordering, offers, reviews, loyalty points and order dashboard possible hain. Aapko menu website, online ordering, POS/inventory system ya local marketing chahiye?",en:"For a cafe/food business we can build a digital menu, location/hours, table or event booking, takeaway/delivery orders, WhatsApp ordering, offers, reviews, loyalty points and an order dashboard. Do you need a menu website, online ordering, a POS/inventory system, or local marketing?"},
-    {keys:["gym","fitness studio","fitness centre","fitness center","yoga studio","pilates studio","zumba class","martial arts","boxing gym","sports academy","personal trainer","crossfit","dance studio"],answer:"🏋️ Fitness business ke liye memberships, trial leads, class timetable, trainer profiles, attendance/check-in, renewal reminders, fee records, workout plans and local lead generation possible hain. Website, member-management software, app ya AI follow-ups mein se kya chahiye?",en:"For a fitness business we can set up memberships, trial leads, class timetables, trainer profiles, attendance/check-in, renewal reminders, fee records, workout plans and local lead generation. Do you need a website, member-management software, an app, or AI follow-ups?"},
-    {keys:["clinic","doctor","dentist","dental clinic","physiotherapy","physio clinic","hospital","pathology lab","diagnostic centre","diagnostic center","radiology","eye clinic","optician","optical shop","pharmacy","medical store","veterinary clinic","vet clinic","mental health practice","therapist"],answer:"🩺 Healthcare business ke liye services/doctor profiles, appointment requests, reminders, clinic timings, location, patient queue and billing workflows plan ho sakte hain. Sensitive patient data ke liye strict privacy/access controls zaroori hain. Website, appointment system ya internal software chahiye?",en:"For a healthcare business we can plan services/doctor profiles, appointment requests, reminders, clinic timings, location, patient queue and billing workflows. Sensitive patient data needs strict privacy and access controls. Do you need a website, an appointment system, or internal software?"},
-    {keys:["boutique","clothing shop","garment shop","fashion store","shoe shop","footwear shop","jewellery shop","jewelry shop","watch shop","cosmetic shop","perfume shop","gift shop","toy shop","book shop","stationery shop","mobile shop","electronics shop","furniture shop","hardware shop","grocery shop","kirana","supermarket","retail store","retail shop","ecommerce store"],answer:"🛍️ Retail/shop business ke liye product catalogue, online orders, stock/inventory, barcode, billing, offers, customer database, WhatsApp orders and delivery status build ho sakte hain. Single shop hai ya multiple branches? Website/e-commerce, POS/inventory software ya marketing chahiye?",en:"For a retail/shop business we can build a product catalogue, online orders, stock/inventory, barcode support, billing, offers, a customer database, WhatsApp orders and delivery status. Is it a single shop or multiple branches? Do you need a website/e-commerce, POS/inventory software, or marketing?"},
-    {keys:["jewellery designer","fashion designer","tailor","tailoring shop","alteration shop","embroidery","printing shop","print shop","signage business","florist","flower shop","plant nursery","pet shop","pet grooming","laundry","dry cleaner","car wash","auto detailing","bike repair","car repair","garage","mechanic","tyre shop","tire shop","car dealer","used car dealer","driving school"],answer:"🔧 Is service/retail business ke liye services/pricing, appointment or job-card tracking, customer history, quotes, inventory, reminders, reviews and WhatsApp enquiries setup ho sakte hain. Aapko customer-facing website, booking system, business dashboard ya leads chahiye?",en:"For this kind of service/retail business we can set up services/pricing, appointment or job-card tracking, customer history, quotes, inventory, reminders, reviews and WhatsApp enquiries. Do you need a customer-facing website, a booking system, a business dashboard, or leads?"},
-    {keys:["real estate","property dealer","property agent","realtor","estate agent","builder","construction company","interior designer","interior design","architect","home renovation","civil contractor","plumber","electrician","pest control","cleaning service","home cleaning","security agency","facility management","moving company","packers and movers","home services"],answer:"🏠 Property/home-service business ke liye service or property listings, project gallery, quote/visit requests, location pages, lead CRM, appointment scheduling and follow-up automation possible hain. Kis city/country mein customers target karte hain?",en:"For a property/home-service business we can build service or property listings, a project gallery, quote/visit requests, location pages, a lead CRM, appointment scheduling and follow-up automation. Which city/country are your customers in?"},
-    {keys:["hotel","resort","homestay","guest house","hostel","serviced apartment","vacation rental","airbnb host","travel agency","tour operator","tour guide","tour company","cab service","taxi service","car rental","bike rental","event planner","event management","wedding planner","banquet hall","party venue"],answer:"✈️ Travel/hospitality/events business ke liye packages or room listings, availability enquiries, booking requests, itineraries, quote forms, WhatsApp, reminders, reviews and customer follow-ups build ho sakte hain. Direct booking/payment chahiye ya pehle enquiries collect karni hain?",en:"For a travel/hospitality/events business we can build package or room listings, availability enquiries, booking requests, itineraries, quote forms, WhatsApp, reminders, reviews and customer follow-ups. Do you need direct booking/payment, or do you want to collect enquiries first?"},
-    {keys:["coaching centre","coaching center","tuition centre","tuition center","school","college","university","daycare","preschool","kindergarten","training institute","language school","music teacher","music school","dance school","online tutor","course creator","e-learning","online course","education business"],answer:"🎓 Education business ke liye course/batch pages, admission enquiries, student records, attendance, fee reminders, timetable, online classes, learning content and parent updates possible hain. Sirf website chahiye ya student/admin portal bhi?",en:"For an education business we can build course/batch pages, admission enquiries, student records, attendance, fee reminders, timetables, online classes, learning content and parent updates. Do you need just a website, or a student/admin portal as well?"},
-    {keys:["accountant","accounting firm","chartered accountant","ca firm","tax consultant","law firm","lawyer","advocate","legal consultant","consultancy","business consultant","hr consultant","recruitment agency","staffing agency","career coach","immigration consultant","visa consultant","insurance agent","financial advisor","financial adviser"],answer:"💼 Professional-services business ke liye trust-building website, service pages, appointment booking, enquiry qualification, secure client intake, CRM, document-request workflow and follow-up automation possible hain. Confidential client information ke liye access and data-retention rules define karenge. Website, leads ya internal workflow mein priority kya hai?",en:"For a professional-services business we can build a trust-building website, service pages, appointment booking, enquiry qualification, secure client intake, a CRM, document-request workflows and follow-up automation. For confidential client information we will define access and data-retention rules. What is your priority - a website, leads, or internal workflows?"},
-    {keys:["photographer","photography studio","videographer","video production","film production","content creator","influencer","podcast studio","marketing agency","advertising agency","graphic designer","web agency","freelancer","portfolio business","artist","musician","dj service"],answer:"🎨 Creative business ke liye portfolio/gallery, service packages, availability calendar, quote requests, client proofing/approval, booking deposits, testimonials and lead capture useful ho sakte hain. Portfolio website chahiye, booking/client portal ya marketing?",en:"For a creative business, a portfolio/gallery, service packages, an availability calendar, quote requests, client proofing/approval, booking deposits, testimonials and lead capture can be useful. Do you need a portfolio website, a booking/client portal, or marketing?"},
-    {keys:["manufacturer","factory","wholesaler","wholesale business","distributor","supplier","exporter","importer","export business","trading company","industrial business","b2b company","logistics company","warehouse","freight forwarder","shipping company","fleet management","transport company","courier service","delivery company"],answer:"🏭 B2B/industrial business ke liye product catalogue, capability pages, quote requests, distributor enquiries, CRM, stock/order workflows and multilingual pages plan ho sakte hain. Target market India hai ya overseas countries bhi?",en:"For a B2B/industrial business we can plan a product catalogue, capability pages, quote requests, distributor enquiries, a CRM, stock/order workflows and multilingual pages. Do you need a catalogue website, an enquiry/CRM system, or export-focused marketing?"},
-    {keys:["ngo","nonprofit","non-profit","charity","foundation","trust","community group","religious organization","mosque","temple","church","association","club","sports club","membership organization"],answer:"🤝 Organization/NGO ke liye mission and impact pages, events, membership forms, volunteer registration, donation information, updates, reports and contact workflows possible hain. Public information website chahiye ya member/donation portal bhi?",en:"For an organisation/NGO we can build mission and impact pages, events, membership forms, volunteer registration, donation information, updates, reports and contact workflows. Do you need a public website, member/donation management, or outreach?"},
-    {keys:["salon software","beauty salon software","spa management","barber software","gym management software","restaurant pos","pos system","point of sale","inventory software","booking software","appointment software","crm software","erp software","accounting software","school management","clinic management","property management software","fleet software"],answer:"🧩 Business-management software ko aapke real workflow ke hisaab se scope karenge: staff roles, records, bookings/orders, payments, notifications, reports and admin dashboard. Kaunsa process abhi spreadsheet/WhatsApp/register par manage hota hai, aur sabse pehle kya automate karna hai?",en:"We scope business-management software around your real workflow: staff roles, records, bookings/orders, payments, notifications, reports and an admin dashboard. Which process is most painful to manage today?"},
-    {keys:["international client","foreign client","overseas client","outside india","outside of india","global client","worldwide client","client from usa","client from uk","client from canada","client from australia","client from uae","client from dubai","client from europe","us client","uk client","international project","foreign customer"],answer:"🌍 Yes, TheDigitalWork can discuss remote projects with clients outside India. We can align scope, communication hours, language, milestones and payment method before starting. Which country is the client in, and do you need a website, app/software, AI automation or marketing?"},
-    {keys:["usd","us dollar","dollar pricing","price in dollars","price in usd","gbp","pounds pricing","eur","euro pricing","aud","cad","aed","dirham","international pricing","foreign currency"],answer:"💱 For overseas projects, the quote should be confirmed in an agreed currency (such as USD, GBP, EUR, AUD, CAD or AED) after scope review. Current INR starting prices are not a fixed foreign-currency quote; payment fees, taxes and provider availability may vary. Which country and currency should we quote in?"},
-    {keys:["timezone","time zone","different time zone","different timezone","uk time","us time","usa time","client time","business hours overseas","meeting time"],answer:"🕒 Remote project calls and updates can be coordinated around mutually agreed working hours. Tell us your country/city and preferred time zone; we'll discuss a suitable meeting window rather than assume your local time."},
-    {keys:["multilingual website","multiple languages","website in spanish","website in arabic","website in french","website in german","website in hindi and english","localization","translate website","translation website"],answer:"🌐 A multilingual website can use translated pages, language switching, localized contact details and country-specific content. Translation quality, right-to-left layouts (for example Arabic) and SEO for each language need to be planned. Which languages and countries do you want to support?"},
-    {keys:["international payment","accept usd","accept foreign payment","stripe international","paypal international","global payment gateway","cross border payment","overseas payment"],answer:"💳 International payments depend on your business country, legal eligibility, currency, provider rules and customer location. We can integrate an eligible payment provider after checking requirements; no gateway or country support should be assumed. Where is your business registered and which countries will pay?"},
-    {keys:["country specific website","multi country website","global ecommerce","international ecommerce","sell worldwide","ship worldwide","multi currency","multiple currencies","international shipping"],answer:"🌎 Selling across countries may require localized pricing/currencies, shipping zones, duties/tax rules, language, returns policy, payment methods and country-specific checkout. Which countries will you sell to, and will you ship products or sell digital services?"},
-    {keys:["whatsapp business","whatsapp catalogue","whatsapp orders"],answer:"💬 WhatsApp Business workflows can support catalogue links, click-to-chat, enquiry capture and approved automated messages. API-based automation may involve provider approval and messaging fees. Do you want manual chat shortcuts or automated replies/follow-ups?"},
-    {keys:["dentist appointment","salon appointment","spa booking","restaurant reservation","hotel booking","event booking","consultation booking","class booking","rental booking"],answer:"📅 Booking flows can show service details, collect preferred date/time, send confirmation/reminders and route requests to staff. Live availability and payment need a connected calendar/backend or booking provider. Which booking rules should apply?"},
-    {keys:["subscription business","membership business","monthly membership","recurring billing","saas business"],answer:"🔁 Subscription workflows can include plans, sign-up, renewals, access rules, failed-payment notices and cancellations. The payment provider must support the business country and recurring-payment rules. Are you selling software access, memberships or a service plan?"},
-    {keys:["multiple branches","multi branch","franchise business","franchise owner","chain business"],answer:"🏬 Multi-branch setup can share a central admin while keeping branch-specific staff, inventory, bookings, sales and reports separated by permissions. How many locations are there, and should each branch have its own manager/login?"},
-    {keys:["lead generation for local business","get local customers","more walk ins","more walk-ins","local customers","google maps customers","near me search"],answer:"📍 Local customer growth can combine a well-optimized Google Business Profile, accurate location/service pages, reviews, click-to-call/WhatsApp, booking forms and targeted ads. Which business and service area/city should we focus on?"},
-    {keys:["i have a business","my business","small business","local business","my shop","my company","my startup"],answer:"🚀 We can help with a business website, online store, custom app/software, AI chatbot/automation or digital marketing. Tell me your business type, country/city and the main result you want—more customers, bookings, sales or smoother operations."}
-  ];
-  for (var ir=0;ir<industryRows.length;ir++) if (tdwHas(q,industryRows[ir].keys)) return (tdwFlow.lang==="english"&&industryRows[ir].en)?industryRows[ir].en:industryRows[ir].answer;
-
-  for (var i=0;i<rows.length;i++) if (tdwHas(q,rows[i].keys)) return (tdwFlow.lang==="english"&&rows[i].en)?rows[i].en:rows[i].answer;
-
-  // Search the existing approved 200+ Q&A array as a secondary fallback.
-  if (typeof botKnowledge !== "undefined" && Array.isArray(botKnowledge)) {
-    for (var j=0;j<botKnowledge.length;j++) {
-      var item=botKnowledge[j];
-      if (!item || !Array.isArray(item.keys) || !item.answer) continue;
-      for (var k=0;k<item.keys.length;k++) {
-        var key=tdwNorm(item.keys[k]);
-        if (key.length>=4 && q.indexOf(key)!==-1) return item.answer;
-      }
-    }
-  }
-  return "";
-}
-function tdwAnswerFallback(input) {
-  var q=tdwNorm(input);
-  if (/^(hello|hi|hii|hey|heya|namaste|salam|assalam|assalamualaikum|assalamu alaikum|good morning|good afternoon|good evening)$/.test(q)) {
-    return tdwFlow.lang==="english"
-      ? "Hi! Welcome to TheDigitalWork. What are you trying to achieve—more leads, online sales, bookings, automation, or a new app?"
-      : "Hi bhai! TheDigitalWork mein welcome 👋 Aap kya achieve karna chahte hain—leads badhana, online sales, bookings, automation, ya app?";
-  }
-  var known=tdwKnownAnswer(q);
-  if (known) return known;
-  return tdwFlow.lang==="english"
-    ? "Tell me what you're trying to achieve and what's currently difficult. I'll recommend a practical option rather than give you a generic definition. For a website issue, share the URL and exact error."
-    : "Aap kya achieve karna chahte hain aur abhi kya dikkat aa rahi hai? Main generic definition ke bajay practical solution suggest karunga. Website error hai to URL aur exact error share karein.";
-}
-function tdwStartNewProject(lang) {
-  tdwFlow={step:"business",project:"website",business:"",goal:"",features:"",budget:"",timeline:"",lang:lang||tdwFlow.lang};
-  return tdwAskBusiness();
-}
-function tdwAskBusiness() {
-  if (tdwFlow.project === "software") return tdwFlow.lang === "english"
-    ? "What process should the app/software manage, and who will use it? Examples: bookings, billing/POS, inventory, memberships, student/patient records, staff, orders, fleet, or multi-branch operations."
-    : "App/software se kaunsa process manage karna hai aur kaun use karega? Jaise booking, billing/POS, inventory, membership, student/patient records, staff, orders, fleet ya multiple branches.";
-  if (tdwFlow.project === "automation") return tdwFlow.lang === "english"
-    ? "What business or profession is this AI tool for? Examples: salon/spa, cafe/restaurant, gym/yoga, clinic/dental, retail shop, hotel/travel, coaching/school, property/home services, professional firm, factory/B2B, NGO, or an overseas business. Any industry is fine."
-    : "Ye AI tool kis business ke liye hai? Jaise salon/spa, cafe/restaurant, gym/yoga, clinic/dental, retail shop, hotel/travel, coaching/school, property/home services, professional firm, factory/B2B, NGO ya overseas business. Koi bhi industry ho, bata dein.";
-  if (tdwFlow.project === "marketing") return tdwFlow.lang === "english"
-    ? "Which business, service, or product do you want to promote, and where are your customers located (city/country)?"
-    : "Kis business, service ya product ko promote karna hai, aur customers kis city/country mein hain?";
-  return tdwFlow.lang === "english"
-    ? "What business or industry is this for? Examples: salon/spa, cafe/restaurant, gym/yoga, clinic/dental, retail/shop, hotel/travel, coaching/school, property/home services, professional firm, factory/B2B, NGO, creator, or an overseas business. Any industry is fine."
-    : "Ye kis business/industry ke liye hai? Jaise salon/spa, cafe/restaurant, gym/yoga, clinic/dental, shop, hotel/travel, coaching/school, property/home services, professional firm, factory/B2B, NGO, creator ya overseas business. Koi bhi industry ho, bata dein.";
-}
-function tdwAskGoal() {
-  var business=tdwNorm(tdwFlow.business);
-  if (tdwFlow.project === "software" && tdwHas(business,["gym","fitness"])) return tdwFlow.lang === "english"
-    ? "For your gym, what matters most: member entry/check-in, attendance, membership expiry and fee dues, trainer schedules, or all-in-one management?"
-    : "Gym ke liye sabse zaroori kya hai — member entry/check-in, attendance, membership expiry aur fees due, trainer schedule, ya all-in-one management?";
-  if (tdwFlow.project === "software" && tdwHas(business,["salon","beauty","parlour","barber","spa"])) return tdwFlow.lang === "english"
-    ? "For your salon, what do you want to manage: appointments, customer records, staff schedules, billing/payments, product stock, or all-in-one management?"
-    : "Salon ke liye kya manage karna hai — appointments, customer records, staff schedule, billing/payments, product stock, ya all-in-one software?";
-  if (tdwFlow.project === "software" && tdwHas(business,["restaurant","food"])) return tdwFlow.lang === "english"
-    ? "For your restaurant, do you need menu/orders, table bookings, billing, delivery tracking, inventory, or all-in-one management?"
-    : "Restaurant ke liye kya chahiye — menu/orders, table booking, billing, delivery tracking, inventory, ya all-in-one management?";
-  if (tdwFlow.project === "software" && tdwHas(business,["clinic","healthcare","doctor"])) return tdwFlow.lang === "english"
-    ? "For your clinic, do you need appointment scheduling, patient records, billing, staff schedules, or reports?"
-    : "Clinic ke liye kya chahiye — appointment schedule, patient records, billing, staff schedule, ya reports?";
-  if (tdwFlow.project === "software" && tdwHas(business,["cafe","restaurant","food","bakery"])) return tdwFlow.lang === "english"
-    ? "For your food business, do you need menu/orders, table bookings, billing/POS, inventory, delivery tracking, or all-in-one management?"
-    : "Food business ke liye kya chahiye — menu/orders, table booking, billing/POS, inventory, delivery tracking, ya all-in-one management?";
-  if (tdwFlow.project === "software" && tdwHas(business,["retail","shop","store","clothing","fashion"])) return tdwFlow.lang === "english"
-    ? "For your shop, do you need product stock, billing/POS, barcode scanning, online orders, customer records, or multi-branch reports?"
-    : "Shop ke liye kya chahiye — product stock, billing/POS, barcode scanning, online orders, customer records, ya multi-branch reports?";
-  if (tdwFlow.project === "software" && tdwHas(business,["education","school","coaching","training"])) return tdwFlow.lang === "english"
-    ? "For your institute, should software manage admissions, students, attendance, batches/timetable, fee reminders, online classes, or reports?"
-    : "Institute ke liye software mein admissions, students, attendance, batches/timetable, fee reminders, online classes, ya reports chahiye?";
-  if (tdwFlow.project === "software" && tdwHas(business,["property","real estate","home services"])) return tdwFlow.lang === "english"
-    ? "For your business, should the system manage listings/jobs, enquiries, appointments/site visits, staff, quotes, or follow-ups?"
-    : "Business ke liye system listings/jobs, enquiries, appointments/site visits, staff, quotes, ya follow-ups manage kare?";
-  if (tdwFlow.project === "software") return tdwFlow.lang === "english"
-    ? "What's the main job: track records, manage staff/customers, take bookings/orders, handle payments, or provide an admin dashboard?"
-    : "Software ka main kaam kya hoga — records track karna, staff/customers manage karna, bookings/orders, payments, ya admin dashboard?";
-  if (tdwFlow.project === "automation" && tdwHas(business,["salon","beauty","parlour","barber","spa"])) return tdwFlow.lang === "english"
-    ? "For your salon, should the AI answer service/price questions, collect appointment requests, send reminders, follow up with customers, or handle all of these?"
-    : "Salon ke liye AI se kya karwana hai — services/prices ke jawab, appointment requests, reminders, customers ka follow-up, ya ye sab?";
-  if (tdwFlow.project === "automation" && tdwHas(business,["gym","fitness"])) return tdwFlow.lang === "english"
-    ? "For your gym, should AI answer membership questions, collect trial-session leads, send renewal reminders, or help with attendance/fee workflows?"
-    : "Gym ke liye AI se kya karwana hai — membership questions, trial-session leads, renewal reminders, ya attendance/fees workflow mein help?";
-  if (tdwFlow.project === "automation") return tdwFlow.lang === "english"
-    ? "What outcome matters most: answer common questions, qualify leads, follow up automatically, take bookings, update business tools, or generate reports?"
-    : "Sabse important result kya hai — FAQs answer karna, leads qualify karna, automatic follow-up, bookings, business tools update karna, ya reports banana?";
-  if (tdwFlow.project === "marketing" && tdwHas(business,["salon","beauty","parlour","barber","spa"])) return tdwFlow.lang === "english"
-    ? "For your salon, is the priority more local walk-ins, appointment bookings, Google visibility, Instagram reach, or repeat customers?"
-    : "Salon ke liye priority kya hai — local walk-ins, appointment bookings, Google par visibility, Instagram reach, ya repeat customers?";
-  return tdwFlow.lang === "english"
-    ? "What result matters most: online sales, more enquiries/leads, bookings, showing your work, or managing orders/customers online?"
-    : "Aapka main goal kya hai — online sales, enquiries/leads badhana, bookings lena, apna work dikhana, ya orders/customers online manage karna?";
-}
-function tdwAskFeatures() {
-  if (tdwFlow.project === "software" && tdwHas(tdwNorm(tdwFlow.business+" "+tdwFlow.goal),["gym","fitness"])) return tdwFlow.lang === "english"
-    ? "For a gym-management app, which features do you need? Member registration/profile, daily check-in and attendance, membership plans/expiry, fee dues/payment records, QR/ID entry, staff logins, or reports? List the must-haves."
-    : "Gym management app mein kya-kya chahiye? Member registration/profile, daily entry aur attendance, membership plans/expiry, fees due/payment records, QR/ID entry, staff login, ya reports? Jo zaroori hain bata dein.";
-  if (tdwFlow.project === "software") return tdwFlow.lang === "english"
-    ? "Which features are essential: user/staff login, records and search, reminders, payments, bookings, reports, QR/barcode scan, or admin dashboard?"
-    : "Kaun-se features zaroori hain — user/staff login, records aur search, reminders, payments, bookings, reports, QR/barcode scan, ya admin dashboard?";
-  if (tdwFlow.project === "automation") return tdwFlow.lang === "english"
-    ? "Where should automation work—website chat, WhatsApp, email, CRM, forms, or spreadsheets? What should happen automatically after a customer contacts you?"
-    : "Automation kahan chalni chahiye — website chat, WhatsApp, email, CRM, forms ya spreadsheet? Customer contact kare to automatically kya hona chahiye?";
-  if (tdwFlow.project === "marketing") return tdwFlow.lang === "english"
-    ? "Which channels are relevant: Google Search/Ads, Instagram/Facebook, SEO, content/reels, or WhatsApp/email follow-ups? Share a monthly budget if known."
-    : "Kaun-se channels chahiye — Google Search/Ads, Instagram/Facebook, SEO, content/reels, ya WhatsApp/email follow-up? Monthly budget pata ho to bata dein.";
-  return tdwFlow.lang === "english"
-    ? "Almost done - what should visitors be able to do on it? For example: see your products with prices and order online, book an appointment, chat on WhatsApp, or just see your work and contact you. Not sure? Just say 'not sure' - I will pick the right option based on your work."
-    : "Bas ek aakhri baat - log website par aakar kya kar sakein: products rate ke saath dekh kar order, booking/appointment, WhatsApp par baat, ya sirf aapke kaam ki jaankari dekh kar sampark? Samajh na aaye to bas 'pata nahi' likh dein - aapke kaam ke hisaab se main khud sahi option chun lunga.";
-}
-function tdwDetectIntent(q) {
-  // Support natural Hinglish phrasing customers actually type, not only exact English keywords.
-  if (tdwHas(q,["app banbani","app banbana","app banani","app banwani","app banwana","app chahiye","software chahiye","software banana","software banani","software banwana","need an app","need a mobile app","want an app","want a mobile app","build an app","create an app","make an app","app for my","app for the","software for my","software for the","management system","web app","mobile app","custom software","gym entry","gym management","gym manage","gym ko manage","gym manage krne","manage gym","manage my gym","gym attendance","member check in","member check-in","entry manage","entry management","attendance app","membership management","staff attendance app","inventory software","booking system","gym members","gym management software","application chahiye","application banwana","application banwani","application banvana","application banana","application bana do","application banane","app bana do","app lagwana","app lagana hai","software bana do","software banado","app bnwana","app bnwani"])) return "software";
-  if (tdwHas(q,["ai tool","ai tools","ai se kaam","ai for my work","ai for my business","ai for work","ai assistant","ai automation","business automation","workflow automation","automate","automation chahiye","automation banwani","automation banwana","whatsapp automation","whatsapp bot","ai chatbot","chatbot chahiye","need a chatbot","need chatbot","want a chatbot","want chatbot","build a chatbot","create a chatbot","chatbot banana","chatbot banwana","chatbot banani","ai assistant banana","lead follow-up automation","auto follow up","automatic follow-up","automate my","bot chahiye","bot banana","bot banani","bot banwana","bot banwani","bot banvana","bot bnwana","bot build","bot karwana","bot karwani","bot lagana","bot lagwana","bot laga do","bot setup","chat bot","chat bot chahiye","bot lagana hai","bot chahiye mujhe","bot wala system"])) return "automation";
-  if (tdwHas(q,["digital marketing chahiye","need digital marketing","want digital marketing","marketing agency","run ads","google ads chahiye","instagram ads","facebook ads","meta ads","seo chahiye","need seo","social media marketing","promote my business","promote my product","leads badhana","customers badhana","marketing karwani","marketing karwana","manage my social media"])) return "marketing";
-  if (tdwHas(q,["i need a website","i want a website","need a website","want a website","website for my","website for our","build a website","make a website","create a website","website banwani","website banvani","website banani","website banana","website banwana","website chahiye","site banwani","site banvani","site banani","site chahiye","landing page","ecommerce","e-commerce","online store","web design chahiye","website build","website karwani","website karwana","website karani","site karwani","website banado","website bana do","site bana do","get a website","website made","dukaan kholni","dukan kholni","online dukaan","online dukan","shop kholni","dukaan online","business online le jana","online le jana hai","website bnwani","website bnwana"])) return "website";
-  return "";
-}
-function tdwExtractGoal(q) {
-  if (tdwHas(q,["online order","order lena","orders lena","online sell","sell online","online sales","bechna hai","orders manage","order manage"])) return "online sales / online orders";
-  if (tdwHas(q,["leads badhana","lead badhana","leads chahiye","lead chahiye","enquiry chahiye","enquiries chahiye","inquiry","customers badhana","customer badhana","zyada customer","more leads","more enquiries","more customers"])) return "more enquiries / leads";
-  if (tdwHas(q,["booking lena","bookings lena","booking chahiye","appointment lena","appointments lena","bookings"])) return "bookings / appointments";
-  if (tdwHas(q,["work dikhana","kaam dikhana","portfolio dikhana","apna kaam dikhana","showcase","show my work"])) return "showing work / portfolio";
-  return "";
-}
-function tdwBeginProject(project,q) {
-  tdwFlow={step:"idle",project:project,business:"",goal:"",features:"",budget:"",timeline:"",lang:tdwFlow.lang};
-  var business=tdwExtractBusiness(q);
-  var gymWorkflow=tdwHas(q,["gym entry","gym management","gym manage","gym ko manage","gym manage krne","manage gym","manage my gym","gym attendance","member check in","member check-in","membership management"]);
-  if (project==="software") {
-    if (gymWorkflow || (business==="gym / fitness business" && tdwHas(q,["entry","attendance","member","manage","management"]))) {
-      tdwFlow.business="gym / fitness business";
-      tdwFlow.goal="gym entry, member check-in and attendance management";
-      tdwFlow.step="features";
-      return tdwAskFeatures();
-    }
-    if (business) { tdwFlow.business=business; var glx=tdwExtractGoal(q); if (glx) { tdwFlow.goal=glx; tdwFlow.step="features"; return tdwAskFeatures(); } tdwFlow.step="goal"; return tdwAskGoal(); }
-    tdwFlow.step="business"; return tdwAskBusiness();
-  }
-  if (project==="automation") {
-    if (tdwHas(q,["whatsapp","chatbot","bot","faq","lead follow-up","follow-up","auto reply","automatic","repetitive","automate"])) {
-      tdwFlow.goal=q; tdwFlow.step="features"; return tdwAskFeatures();
-    }
-    tdwFlow.step="business"; return tdwAskBusiness();
-  }
-  if (project==="marketing") {
-    if (business) { tdwFlow.business=business; var glx=tdwExtractGoal(q); if (glx) { tdwFlow.goal=glx; tdwFlow.step="features"; return tdwAskFeatures(); } tdwFlow.step="goal"; return tdwAskGoal(); }
-    tdwFlow.step="business"; return tdwAskBusiness();
-  }
-  if (business) { tdwFlow.business=business; var glx=tdwExtractGoal(q); if (glx) { tdwFlow.goal=glx; tdwFlow.step="features"; return tdwAskFeatures(); } tdwFlow.step="goal"; return tdwAskGoal(); }
-  tdwFlow.step="business"; return tdwAskBusiness();
-}
-function tdwStartFresh() {
-  tdwFlow={step:"idle",project:"",business:"",goal:"",features:"",budget:"",timeline:"",lang:tdwFlow.lang};
-  return tdwFlow.lang==="english"
-    ? "Sure, let's start fresh. What do you need: a website, app/custom software, AI chatbot/automation, or digital marketing?"
-    : "Theek hai bhai, fresh start karte hain. Aapko kya chahiye — website, app/custom software, AI chatbot/automation, ya digital marketing?";
-}
-function tdwNotSure(q) {
-  return tdwHas(q,["pata nahi","nahi pata","not sure","dont know","don't know","aap batao","tum batao","aap decide","jo sahi lage","jo best ho","samajh nahi","koi idea nahi","idea nahi hai","jo theek lage","kuch bhi chalega","aap chun lo"]);
-}
-function botReply(input) {
-  var q=tdwNorm(input);
-  if (!q) return;
-  tdwSetLanguage(input);
-  var greeting=/^(hello|hi|hii|hey|heya|namaste|salam|assalam|assalamualaikum|assalamu alaikum|good morning|good afternoon|good evening)$/.test(q);
-  var faqQuestion=tdwHas(q,["services","what service","what services","what do you do","price","pricing","cost","how much","kitna","kitne","kharcha","quote","not working","website error","site down","contact number","phone number","email address","what is","what are","how does","how do","why does","why do","kya hai","kya hota","kaise kaam karta"]);
-  var projectIntent=tdwDetectIntent(q);
-  var yes=/^(yes|yeah|yep|haan|han|ha|bilkul|sahi|correct|thik hai|theek hai|sure|okay|ok)(?:[.! ,]|$)/.test(q);
-  var no=/^(no|nahi|nahin|not really|galat|kuch aur)(?:[.! ,]|$)/.test(q);
-  var response;
-
-  if (greeting) {
-    response=tdwAnswerFallback(input);
-  } else if (tdwHas(q,["start over","restart","start again","naya project","new project","fresh start","dobara shuru"])) {
-    response=tdwStartFresh();
-  } else if (projectIntent && (tdwFlow.step==="idle" || projectIntent!==tdwFlow.project)) {
-    // Explicit new service requests can switch flow mid-conversation, e.g. website -> gym-entry app.
-    response=tdwBeginProject(projectIntent,q);
-  } else if (faqQuestion && tdwKnownAnswer(q)) {
-    response=tdwKnownAnswer(q);
-  } else if (tdwFlow.step==="business") {
-    tdwFlow.business=input.trim(); var gl2=tdwExtractGoal(q); if (gl2) { tdwFlow.goal=gl2; tdwFlow.step="features"; response=tdwAskFeatures(); } else { tdwFlow.step="goal"; response=tdwAskGoal(); }
-  } else if (tdwFlow.step==="goal") {
-    tdwFlow.goal=tdwNotSure(q) ? "" : input.trim(); tdwFlow.step="features"; response=tdwAskFeatures();
-  } else if (tdwFlow.step==="features") {
-    tdwFlow.features=tdwNotSure(q) ? "" : input.trim(); tdwFlow.step="recommendation"; response=tdwRecommend();
-  } else if (tdwFlow.step==="recommendation" && no) {
-    tdwFlow.step="features"; response=tdwAskFeatures();
-  } else if (tdwFlow.step==="recommendation" && yes) {
-    tdwFlow.step="budget"; response=tdwAskBudget();
-  } else if (tdwFlow.step==="budget") {
-    tdwFlow.budget=input.trim(); tdwFlow.step="timeline"; response=tdwAskTimeline();
-  } else if (tdwFlow.step==="timeline") {
-    tdwFlow.timeline=input.trim(); tdwFlow.step="done";
-    response=tdwRecommend()+"\n\nProject discuss karne ke liye WhatsApp: +91 76175 55488 / +91 81268 12317.";
-  } else {
-    response=tdwAnswerFallback(input);
-  }
-  setTimeout(function(){addMsg(response,"bot");},350);
-}
-var tdwAiHistory = [];
-function tdwAiReply(input) {
-  tdwAiHistory.push({ role: "user", content: input });
-  if (tdwAiHistory.length > 12) tdwAiHistory = tdwAiHistory.slice(-12);
-  var done = false;
-  function fallback() { if (!done) { done = true; botReply(input); } }
-  var timer = setTimeout(fallback, 12000);
-  try {
-    fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: tdwAiHistory }) })
-      .then(function (r) { if (!r.ok) throw new Error("ai"); return r.json(); })
-      .then(function (d) {
-        if (done) return;
-        if (d && d.reply) {
-          done = true; clearTimeout(timer);
-          tdwAiHistory.push({ role: "assistant", content: d.reply });
-          setTimeout(function () { addMsg(d.reply, "bot"); }, 350);
-        } else { clearTimeout(timer); fallback(); }
-      })
-      .catch(function () { clearTimeout(timer); fallback(); });
-  } catch (e) { clearTimeout(timer); fallback(); }
-}
-function toggleChat() {
-  chatOpen = !chatOpen;
-  if(chatBox) chatBox.classList.toggle('open', chatOpen);
-  if(chatToggle) chatToggle.innerHTML = chatOpen ? '&#10005;' : '&#128172;';
-  if(chatOpen && chatMsgs && chatMsgs.children.length === 0) {
-    setTimeout(function(){addMsg('👋 Hi! I can help with websites, apps/software, AI chatbots & automation, and digital marketing. Tell me what you want to build or what problem you need to solve.', 'bot')}, 300);
-  }
-}
-
-if(chatToggle) chatToggle.addEventListener('click', toggleChat);
-if(chatXBtn) chatXBtn.addEventListener('click', toggleChat);
-
-function sendMsg() {
-  var val = chatInp ? chatInp.value.trim() : '';
-  if(!val) return;
-  addMsg(val, 'user');
-  chatInp.value = '';
-  tdwAiReply(val);
-}
-if(chatSnd) chatSnd.addEventListener('click', sendMsg);
-if(chatInp) chatInp.addEventListener('keydown', function(e){ if(e.key==='Enter') sendMsg(); });
-
-if(chatQuick){
-  chatQuick.querySelectorAll('.qbtn').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var t = btn.textContent.trim();
-      addMsg(t, 'user');
-      tdwAiReply(t);
-    });
-  });
-}
-
-})();
 </script>
 </body>
 </html>
