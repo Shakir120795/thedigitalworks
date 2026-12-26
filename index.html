@@ -49,12 +49,12 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;min-h
 .logo .mark{width:48px;height:48px;border-radius:14px;display:block}
 .logo b{font-family:Poppins;font-weight:800;font-size:24px;letter-spacing:.2px;color:var(--navy);display:block;line-height:1.05}
 .logo small{font-size:9.5px;color:var(--mut);letter-spacing:.4px}
-nav{display:flex;gap:30px;font-weight:600;font-size:15.5px;color:var(--navy);white-space:nowrap}
-nav>a,nav .drop>span{padding:26px 0;display:inline-block;cursor:pointer}
-nav a:hover,nav .drop:hover>span{color:var(--blue)}
+header nav{display:flex;gap:30px;font-weight:600;font-size:15.5px;color:var(--navy);white-space:nowrap}
+header nav>a,header nav .drop>span{padding:26px 0;display:inline-block;cursor:pointer}
+header nav a:hover,header nav .drop:hover>span{color:var(--blue)}
 .drop{position:relative}
-.menu{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#fff;border-radius:16px;box-shadow:0 24px 55px rgba(23,69,58,.18);padding:22px;width:520px;grid-template-columns:1fr 1fr;gap:6px 22px;z-index:70}
-.drop:hover .menu{display:grid}
+.menu{display:none!important;visibility:hidden;opacity:0;pointer-events:none;transition:opacity .25s;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#fff;border-radius:16px;box-shadow:0 24px 55px rgba(23,69,58,.18);padding:22px;width:520px;grid-template-columns:1fr 1fr;gap:6px 22px;z-index:70}
+.drop:hover .menu,.drop:focus-within .menu{display:grid!important;visibility:visible;opacity:1;pointer-events:auto}
 .menu a{padding:9px 12px;border-radius:10px;font-size:14.5px;font-weight:500;color:var(--ink)}
 .menu a:hover{background:var(--sky);color:var(--blue)}
 .burger{display:none;background:none;border:0;font-size:28px;color:var(--navy);cursor:pointer}
@@ -199,8 +199,8 @@ footer h4{color:#fff;margin-bottom:18px;font-size:15px;letter-spacing:2px}
 .floats .call{background:var(--blue)}
 .floats .wa{background:#25d366}
 @media(max-width:1020px){
- nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:14px 22px;box-shadow:0 22px 34px rgba(23,69,58,.14);gap:2px}
- nav.open{display:flex}nav>a,nav .drop>span{padding:11px 0}
+ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:14px 22px;box-shadow:0 22px 34px rgba(23,69,58,.14);gap:2px}
+ header nav.open{display:flex}header nav>a,header nav .drop>span{padding:11px 0}
  .menu{position:static;transform:none;width:auto;box-shadow:none;padding:6px 0 12px}
  .burger{display:block}header .btn.outline{display:none}
  .hero .wrap,.app-grid,.why-panel{grid-template-columns:1fr}
@@ -253,7 +253,7 @@ footer h4{color:#fff;margin-bottom:18px;font-size:15px;letter-spacing:2px}
 @keyframes slidein{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
 .bus-track{position:absolute;left:0;right:0;bottom:26px;height:86px}
 .road{position:absolute;left:0;right:0;bottom:8px;height:8px;border-radius:8px;background:repeating-linear-gradient(90deg,#cfe4d6 0 34px,transparent 34px 54px)}
-.bus{position:absolute;bottom:18px;left:0;font-size:58px;filter:drop-shadow(0 12px 14px rgba(23,69,58,.25))}
+.bus{position:absolute;bottom:14px;left:0;font-size:46px;filter:drop-shadow(0 12px 14px rgba(23,69,58,.25))}
 .scene.on .bus{animation:drive 4.6s ease-in-out infinite alternate}
 @keyframes drive{from{left:2%}to{left:calc(100% - 84px)}}
 /* reveal on scroll */
