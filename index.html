@@ -287,6 +287,33 @@ footer .logo b{color:var(--navy)}
 .foot-links a:hover{color:var(--coral)}
 .foot-contact{padding-top:12px;font-size:14.5px;display:grid;gap:7px}
 .copy{border-top:1px solid #f3e5c3}
+
+/* real screens + devices */
+.phone img{width:100%;display:block;border-radius:27px;aspect-ratio:9/18.5;object-fit:cover;object-position:top}
+.screens-sec{background:linear-gradient(180deg,#e7f6ee,#fff9ee)}
+.devices{display:flex;align-items:flex-end;justify-content:center;gap:34px;margin:52px 0 14px;flex-wrap:wrap}
+.device{text-align:center}
+.device .frame{background:#17352c;border-radius:20px;padding:12px;box-shadow:0 30px 60px rgba(23,69,58,.28);margin:0 auto}
+.device img{display:block;width:100%;border-radius:10px;object-fit:cover;object-position:top;background:#fff}
+.laptop .frame{width:min(560px,92vw)}
+.laptop img{aspect-ratio:16/10}
+.laptop .base{height:14px;background:#26594a;border-radius:0 0 18px 18px;margin:0 auto;width:min(620px,96vw)}
+.tablet .frame{width:270px;border-radius:26px}
+.tablet img{aspect-ratio:3/4;border-radius:16px}
+.mphone .frame{width:196px;border-radius:34px;padding:9px}
+.mphone img{aspect-ratio:9/18.5;border-radius:26px}
+.device b{display:block;margin-top:16px;font-family:Poppins;color:var(--navy);font-size:17px}
+.device span{color:var(--mut);font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:24px;margin-top:56px}
+.shot{background:#fff;border:1px solid var(--line);border-radius:28px;padding:14px;box-shadow:0 16px 40px rgba(23,69,58,.10);transition:.3s}
+.shot:hover{transform:translateY(-7px)}
+.shot .win{border-radius:20px;overflow:hidden;aspect-ratio:9/14;background:#eef3f6}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:object-position 2.6s ease}
+.shot:hover img{object-position:bottom}
+.shot h3{font-size:18px;margin:18px 6px 5px}
+.shot p{color:var(--mut);font-size:14px;margin:0 6px 8px}
+.feat-chips{display:flex;gap:11px;flex-wrap:wrap;justify-content:center;margin-top:40px}
+.feat-chips span{background:#fff;border:1.5px solid var(--line);border-radius:40px;padding:9px 19px;font-weight:600;color:var(--navy);font-size:14.5px}
 </style>
 </head>
 <body>
@@ -315,7 +342,7 @@ footer .logo b{color:var(--navy)}
 <a href="#offerings">🪷 RFID &amp; Biometric</a><a href="#offerings">💬 WhatsApp Integration</a>
 </span></span>
 <span class="drop"><span>About ▾</span><span class="menu">
-<a href="#why">⭐ Why TheDigitalWork</a><a href="#journey">🛤️ Our Journey</a>
+<a href="#screens">📱 Real Screens</a><a href="#why">⭐ Why TheDigitalWork</a><a href="#journey">🛤️ Our Journey</a>
 <a href="#journey">⚙️ Implementation</a><a href="smart-campus.html">🏫 Smart Campus</a>
 </span></span>
 <a href="#clients">Schools</a>
@@ -461,20 +488,8 @@ footer .logo b{color:var(--navy)}
 
 <section class="sec app-sec" id="app"><div class="wrap"><div class="app-grid">
 <div class="phones">
-<div class="phone"><div class="screen">
-<h4>Namaste, Aarav 👋</h4><small>Class 8-B • Roll No. 14</small>
-<div class="mini"><b>📚 Today's Homework</b><br>Maths Ch. 7 • Science diagram<div class="bar"><i style="width:70%"></i></div></div>
-<div class="mini"><b>💳 Fee Due</b><br>Term 2 — Pay online in 1 tap</div>
-<div class="mini"><b>📩 Circular</b><br>Annual Day rehearsal, Friday 9 AM</div>
-<div class="mini"><b>🚌 Bus No. 4</b><br>Arriving in 6 minutes</div>
-</div></div>
-<div class="phone"><div class="screen">
-<h4>Principal Dashboard</h4><small>Today at a glance</small>
-<div class="mini"><b>✅ Attendance</b><br>96.4% students present<div class="bar"><i style="width:96%"></i></div></div>
-<div class="mini"><b>💰 Fees Today</b><br>₹2,84,500 collected online</div>
-<div class="mini"><b>🎓 New Admissions</b><br>18 enquiries this week</div>
-<div class="mini"><b>🪪 Visitors</b><br>12 approved • 0 pending</div>
-</div></div>
+<div class="phone"><img src="assets/screens/03-parent-home.jpg" alt="Parent app home screen" loading="lazy"></div>
+<div class="phone"><img src="assets/screens/04-homework.jpg" alt="Homework assign screen" loading="lazy"></div>
 </div>
 <div>
 <span class="kicker">Explore Our Most Advanced</span>
@@ -488,6 +503,28 @@ footer .logo b{color:var(--navy)}
 </div>
 </div></div></section>
 
+
+<section class="sec screens-sec" id="screens"><div class="wrap">
+<div class="center">
+<span class="kicker">Real Software, Real Screens</span>
+<h2>Phone, Tablet ya Laptop — Har Jagah Chalta Hai</h2>
+<p class="sub">Ek hi ERP, teen jagah — school office ke laptop par, teacher ke tablet par, aur parents ke phone par. Neeche hamare asal software ki screens dekho.</p>
+</div>
+<div class="devices">
+<div class="device laptop"><div class="frame"><img src="assets/screens/05-students-and-staff.jpg" alt="Students and staff on laptop" loading="lazy"></div><div class="base"></div><b>💻 Web / Laptop</b><span>School office ke liye pura admin panel</span></div>
+<div class="device tablet"><div class="frame"><img src="assets/screens/06-exams-and-results.jpg" alt="Exams and results on tablet" loading="lazy"></div><b>📟 Tablet</b><span>Classroom me teacher ke haath me</span></div>
+<div class="device mphone"><div class="frame"><img src="assets/screens/03-parent-home.jpg" alt="Parent app on phone" loading="lazy"></div><b>📱 Mobile App</b><span>Parents aur teachers ke phone par</span></div>
+</div>
+<div class="gallery">
+<div class="shot"><div class="win"><img src="assets/screens/03-parent-home.jpg" alt="Parent app home" loading="lazy"></div><h3>👨‍👩‍👧 Parent App</h3><p>Bachche ki attendance, fees, homework aur timetable — sab parents ke phone par.</p></div>
+<div class="shot"><div class="win"><img src="assets/screens/04-homework.jpg" alt="Assign homework" loading="lazy"></div><h3>📚 Homework</h3><p>Teacher homework de, parents ko turant notification — poori class ko ya chune hue bachchon ko.</p></div>
+<div class="shot"><div class="win"><img src="assets/screens/05-students-and-staff.jpg" alt="Students and staff" loading="lazy"></div><h3>🧑‍🎓 Students &amp; Staff</h3><p>Har bachcha apne parents ke saath ek hi card par — naam, mobile, sab ek jagah.</p></div>
+<div class="shot"><div class="win"><img src="assets/screens/06-exams-and-results.jpg" alt="Exams and results" loading="lazy"></div><h3>📝 Exams &amp; Results</h3><p>Exam banao, marks bharo, result publish karo — parents ko tabhi dikhega jab aap chaaho.</p></div>
+</div>
+<div class="feat-chips">
+<span>📥 Attendance history CSV export</span><span>🪪 ID card print</span><span>🖨️ Marksheet print</span><span>🏷️ RFID card linking</span><span>💳 Online fees</span><span>🔔 Instant notifications</span>
+</div>
+</div></section>
 <section class="sec journey-sec" id="journey"><div class="wrap">
 <div class="center">
 <h2>We're Here to Help You Find the Best Way to Succeed</h2>
