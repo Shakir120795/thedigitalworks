@@ -761,7 +761,7 @@ document.getElementById('tNext').onclick=()=>tgo(tcur+1);
 setInterval(()=>tgo(tcur+1),7000);
 // Lead form -> WhatsApp
 (function(){
- const strengths=['200 se kam students','200 – 500 students','500 – 1000 students','1000 – 2000 students','2000+ students'];
+ const strengths=['Less than 200 students','200 – 500 students','500 – 1000 students','1000 – 2000 students','2000+ students'];
  const slider=document.getElementById('f-strength');
  slider.addEventListener('input',e=>document.getElementById('strengthVal').textContent=strengths[e.target.value]);
  document.getElementById('leadForm').addEventListener('submit',e=>{
