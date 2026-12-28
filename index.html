@@ -96,6 +96,33 @@ header nav a:hover,header nav .drop:hover>span{color:var(--blue)}
 .lead-grid input,.lead-grid select{width:100%;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;font-family:Inter;font-size:15px;background:#fbfdff}
 .lead-card .full{grid-column:1/-1}
 .lead-card button{width:100%;letter-spacing:1.5px}
+
+.lead-card{position:relative;overflow:hidden}
+.lead-prog{position:absolute;top:0;left:0;height:5px;width:0;background:linear-gradient(90deg,var(--blue),var(--coral));border-radius:0 4px 4px 0;transition:width .5s ease}
+.lead-hello{text-align:center;color:var(--mut);font-size:15px;margin:-12px 0 18px;min-height:22px;transition:.3s}
+.lead-hello b{color:var(--blue)}
+.field{position:relative}
+.field input{transition:.25s}
+.field input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(13,148,100,.14);background:#fff}
+.field .tick{position:absolute;right:13px;top:50%;transform:translateY(-50%) scale(.4);width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;font-size:13px;display:grid;place-items:center;opacity:0;transition:.25s}
+.field.ok input{border-color:var(--blue);background:#f2fbf6}
+.field.ok .tick{opacity:1;transform:translateY(-50%) scale(1)}
+.field.bad input{border-color:#e5533d;background:#fff6f3}
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:4px 0 2px}
+.chips button{font-family:Poppins;font-weight:600;font-size:14px;padding:10px 20px;border-radius:50px;border:1.5px solid var(--line);background:#fff;color:#7d9387;cursor:pointer;transition:.2s}
+.chips button:hover{border-color:var(--blue);transform:translateY(-2px)}
+.chips button.on{background:var(--navy);color:#fff;border-color:var(--navy);box-shadow:0 10px 22px rgba(23,69,58,.28)}
+.lead-label{grid-column:1/-1;text-align:center;font-family:Poppins;font-weight:600;font-size:14.5px;color:var(--navy);margin-top:8px}
+.strength{grid-column:1/-1;display:flex;align-items:center;gap:16px;background:#fbfdff;border:1.5px solid var(--line);border-radius:14px;padding:14px 18px}
+.strength span{font-size:14px;color:var(--mut);white-space:nowrap}
+.strength b{font-family:Poppins;color:var(--blue);min-width:118px;text-align:right}
+.strength input[type=range]{flex:1;accent-color:var(--blue);height:6px;cursor:pointer}
+#leadBtn{transition:.3s}
+#leadBtn:disabled{opacity:.55;cursor:not-allowed;filter:grayscale(.3)}
+.lead-done{text-align:center;padding:26px 10px;animation:fade .5s}
+.lead-done .big-tick{width:84px;height:84px;margin:0 auto 16px;border-radius:50%;background:linear-gradient(140deg,var(--blue),#0d7a5c);color:#fff;font-size:42px;display:grid;place-items:center;box-shadow:0 18px 40px rgba(13,148,100,.4);animation:pop .55s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{0%{transform:scale(.3)}100%{transform:scale(1)}}
+@media(max-width:760px){.lead-grid{grid-template-columns:1fr 1fr}.strength{flex-wrap:wrap}.strength b{text-align:left}}
 /* offerings */
 .tabs{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:38px 0 36px}
 .tabs button{font-family:Poppins;font-weight:600;font-size:15px;padding:12px 26px;border-radius:50px;border:1.5px solid var(--line);background:#fff;color:#8aa096;cursor:pointer;transition:.2s}
@@ -437,15 +464,22 @@ footer .logo b{color:var(--navy)}
 </div></section>
 
 <section class="lead" id="demo"><div class="wrap">
-<form class="lead-card" id="leadForm">
+<form class="lead-card" id="leadForm" novalidate>
+<div class="lead-prog" id="leadProg"></div>
 <h3>Get TheDigitalWork ERP for Your School</h3>
+<p class="lead-hello" id="leadHello">30 second me form bhariye — hum aapko free demo dikhayenge 🙏</p>
 <div class="lead-grid">
-<input required id="f-name" placeholder="Full Name">
-<input id="f-email" type="email" placeholder="Email ID">
-<input required id="f-phone" type="tel" placeholder="Mobile Number">
-<input required id="f-school" placeholder="School / Organization">
-<input class="full" id="f-msg" placeholder="Your message (city, student strength, what you want to see)">
-<button class="btn full" type="submit">SUBMIT</button>
+<div class="field"><input id="f-name" placeholder="Full Name" autocomplete="name"><span class="tick">✓</span></div>
+<div class="field"><input id="f-phone" type="tel" inputmode="numeric" placeholder="Mobile Number (10 digit)" autocomplete="tel"><span class="tick">✓</span></div>
+<div class="field"><input id="f-school" placeholder="School / Organization"><span class="tick">✓</span></div>
+<div class="field"><input id="f-city" placeholder="City"><span class="tick">✓</span></div>
+<div class="lead-label">Aapko kis cheez me interest hai?</div>
+<div class="chips full" id="interestChips">
+<button type="button" class="on">School ERP</button><button type="button">Mobile App</button><button type="button">E-Learning</button><button type="button">Smart Technology</button><button type="button">School Website</button>
+</div>
+<div class="strength"><span>🎓 Student strength</span><input type="range" id="f-strength" min="0" max="4" step="1" value="1"><b id="strengthVal">200 – 500 students</b></div>
+<input class="full" id="f-msg" placeholder="Kuch aur batana hai? (optional)">
+<button class="btn full" type="submit" id="leadBtn" disabled>Naam, Mobile aur School bhariye</button>
 </div>
 </form>
 </div></section>
@@ -731,13 +765,51 @@ function tgo(i){tcards[tcur].classList.remove('on');tcur=(i+tcards.length)%tcard
 document.getElementById('tPrev').onclick=()=>tgo(tcur-1);
 document.getElementById('tNext').onclick=()=>tgo(tcur+1);
 setInterval(()=>tgo(tcur+1),7000);
-// Lead form -> WhatsApp
-document.getElementById('leadForm').addEventListener('submit',e=>{
- e.preventDefault();
- const v=id=>document.getElementById(id).value.trim();
- const text=`Namaste! Mujhe School ERP ka free demo chahiye.%0AName: ${encodeURIComponent(v('f-name'))}%0AEmail: ${encodeURIComponent(v('f-email'))}%0APhone: ${encodeURIComponent(v('f-phone'))}%0ASchool: ${encodeURIComponent(v('f-school'))}%0AMessage: ${encodeURIComponent(v('f-msg'))}`;
- window.open('https://wa.me/918126812317?text='+text,'_blank');
-});
+// Dynamic lead form -> WhatsApp
+(function(){
+ const $=id=>document.getElementById(id);
+ const strengths=['200 se kam students','200 – 500 students','500 – 1000 students','1000 – 2000 students','2000+ students'];
+ const checks={
+  'f-name':v=>v.length>=3,
+  'f-phone':v=>/^[6-9]\d{9}$/.test(v.replace(/\D/g,'').slice(-10)),
+  'f-school':v=>v.length>=3,
+  'f-city':v=>v.length>=2
+ };
+ function refresh(){
+  let done=0;const total=4;
+  for(const id in checks){
+   const el=$(id),ok=checks[id](el.value.trim());
+   el.parentElement.classList.toggle('ok',ok);
+   el.parentElement.classList.toggle('bad',el.value.trim().length>2&&!ok);
+   if(ok)done++;
+  }
+  $('leadProg').style.width=(done/total*100)+'%';
+  const name=$('f-name').value.trim().split(' ')[0];
+  $('leadHello').innerHTML=name.length>=3
+    ?`Namaste <b>${name} ji</b> 🙏 bas ${total-done>0?(total-done)+' cheez aur':'ho gaya — demo ke liye taiyaar!'}`
+    :'30 second me form bhariye — hum aapko free demo dikhayenge 🙏';
+  const btn=$('leadBtn'),ready=done>=3&&checks['f-phone']($('f-phone').value);
+  btn.disabled=!ready;
+  btn.textContent=ready?'🚀 Free Demo Book Karein — WhatsApp par bhejein':'Naam, Mobile aur School bhariye';
+ }
+ ['f-name','f-phone','f-school','f-city'].forEach(id=>$(id).addEventListener('input',refresh));
+ $('f-phone').addEventListener('input',e=>{e.target.value=e.target.value.replace(/[^\d+ ]/g,'').slice(0,14)});
+ document.querySelectorAll('#interestChips button').forEach(b=>b.onclick=()=>b.classList.toggle('on'));
+ $('f-strength').addEventListener('input',e=>$('strengthVal').textContent=strengths[e.target.value]);
+ refresh();
+ $('leadForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim();
+  const interest=[...document.querySelectorAll('#interestChips button.on')].map(b=>b.textContent).join(', ')||'School ERP';
+  const lines=['Namaste! Mujhe free demo chahiye.','Name: '+v('f-name'),'Phone: '+v('f-phone'),'School: '+v('f-school')];
+  if(v('f-city'))lines.push('City: '+v('f-city'));
+  lines.push('Interest: '+interest,'Student strength: '+strengths[$('f-strength').value]);
+  if(v('f-msg'))lines.push('Message: '+v('f-msg'));
+  const url='https://wa.me/918126812317?text='+encodeURIComponent(lines.join('\n'));
+  $('leadForm').innerHTML='<div class="lead-done"><div class="big-tick">✓</div><h3>Dhanyavaad, '+v('f-name').split(' ')[0]+' ji!</h3><p style="color:var(--mut);margin-top:8px">WhatsApp khul raha hai — bas <b>Send</b> dabaiye, hum turant sampark karenge.<br>Agar WhatsApp na khule to call karein: <a href="tel:+918126812317"><b>+91 81268 12317</b></a></p></div>';
+  setTimeout(()=>window.open(url,'_blank'),700);
+ });
+})();
 </script>
 <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
 <script>
