@@ -11,7 +11,7 @@
 <meta property="og:description" content="One platform to run your entire school — ERP, mobile apps, e-learning, website and smart technology.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://thedigitalwork.in/">
-<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="icon" type="image/png" href="favicon-192.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"TheDigitalWork School ERP","applicationCategory":"BusinessApplication","operatingSystem":"Web, Android, iOS","description":"Complete school management software with ERP, mobile apps, e-learning, school website and smart technology.","provider":{"@type":"Organization","name":"TheDigitalWork","url":"https://thedigitalwork.in","email":"hello@thedigitalwork.in","telephone":"+91-81268-12317","address":{"@type":"PostalAddress","addressLocality":"Agra","postalCode":"282001","addressCountry":"IN"}}}
 </script>
@@ -60,6 +60,10 @@ header nav a:hover,header nav .drop:hover>span{color:var(--blue)}
 .burger{display:none;background:none;border:0;font-size:28px;color:var(--navy);cursor:pointer}
 /* hero */
 .hero{background:linear-gradient(110deg,#fff6e0 0%,#fffdf7 48%,#e7f6ee 100%);position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center right;opacity:0;transition:opacity 1.4s ease;z-index:0}
+.hero-bg.on{opacity:.55}
+.hero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(255,249,238,.96) 0%,rgba(255,249,238,.82) 42%,rgba(255,249,238,.18) 75%,rgba(255,249,238,0) 100%)}
+@media(max-width:900px){.hero-bg.on{opacity:.32}.hero-shade{background:linear-gradient(180deg,rgba(255,249,238,.94),rgba(255,249,238,.75))}}
 .hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(255,194,75,.35);right:-150px;top:-210px}
 .hero:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:rgba(23,184,144,.20);right:280px;bottom:-190px}
 .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:72px 20px 120px}
@@ -152,7 +156,11 @@ header nav a:hover,header nav .drop:hover>span{color:var(--blue)}
 .why-panel .txt{background:#fff;border:1px solid var(--line);border-radius:20px;padding:38px;box-shadow:0 16px 40px rgba(23,69,58,.08)}
 .why-panel h3{font-size:27px;margin-bottom:12px}
 .why-panel p{color:var(--mut);margin-bottom:20px}
-.why-art{background:linear-gradient(135deg,var(--sky),#ffe9e1);border-radius:46% 54% 52% 48%/48% 46% 54% 52%;min-height:330px;display:grid;place-items:center;font-size:118px}
+.why-bar button span img{width:40px;height:40px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 4px;border:2px solid #e3efe6}
+.why-bar button.on span img{border-color:var(--coral)}
+.why-art{overflow:hidden;padding:0!important}
+.why-art img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block}
+.why-art-old{background:linear-gradient(135deg,var(--sky),#ffe9e1);border-radius:46% 54% 52% 48%/48% 46% 54% 52%;min-height:330px;display:grid;place-items:center;font-size:118px}
 /* clients */
 .clients-sec{background:var(--pale)}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:42px}
@@ -291,6 +299,10 @@ footer .logo b{color:var(--navy)}
 .foot-min p{max-width:340px;margin-top:14px;font-size:14.5px}
 .foot-links{display:flex;gap:28px;flex-wrap:wrap;font-weight:600;color:var(--navy);padding-top:12px}
 .foot-links a:hover{color:var(--coral)}
+.foot-list h4{font-family:Poppins;font-size:15px;color:var(--navy);margin:0 0 12px;letter-spacing:.4px}
+.foot-list ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.foot-list a{color:var(--mut);font-size:14.5px}
+.foot-list a:hover{color:var(--blue)}
 .foot-contact{padding-top:12px;font-size:14.5px;display:grid;gap:7px}
 .copy{border-top:1px solid #f3e5c3}
 
@@ -326,6 +338,7 @@ footer .logo b{color:var(--navy)}
 <div class="topbar"><div class="wrap">
 <span class="sales">Sales Enquiry</span>
 <span>📞 <a href="tel:+918126812317">+91 81268 12317</a></span>
+<span>📞 <a href="tel:+917617555488">+91 76175 55488</a></span>
 <span>✉️ <a href="mailto:hello@thedigitalwork.in">hello@thedigitalwork.in</a></span>
 <span class="follow">Follow Us
 <a class="soc" href="https://www.facebook.com/profile.php?id=61596758001292" target="_blank" rel="noopener" aria-label="Facebook">f</a>
@@ -336,7 +349,7 @@ footer .logo b{color:var(--navy)}
 </span>
 </div></div>
 <header><div class="wrap">
-<a class="logo" href="/"><img class="mark" src="logo.svg" alt="TheDigitalWork logo"><span><b>TheDigitalWork</b><small>School ERP for Modern Schools</small></span></a>
+<a class="logo" href="/"><img class="mark" src="logo-icon.png" alt="TheDigitalWork logo"><span><b>TheDigitalWork</b><small>School ERP for Modern Schools</small></span></a>
 <nav id="nav">
 <a href="#offerings">School ERP</a>
 <span class="drop"><span>Services ▾</span><span class="menu">
@@ -360,7 +373,7 @@ footer .logo b{color:var(--navy)}
 <div style="display:flex;align-items:center;gap:12px"><a class="btn outline" href="#demo">Contact Us</a><button class="burger" onclick="document.getElementById('nav').classList.toggle('open')">☰</button></div>
 </div></header>
 
-<section class="hero"><div class="wrap">
+<section class="hero"><div class="hero-bg on" style="background-image:url(assets/hero-bg-1.jpg)"></div><div class="hero-bg" style="background-image:url(assets/hero-bg-2.jpg)"></div><div class="hero-bg" style="background-image:url(assets/hero-bg-3.jpg)"></div><div class="hero-shade"></div><div class="wrap">
 <div>
 <div class="slide on">
 <span class="kicker">TheDigitalWork ERP</span>
@@ -576,21 +589,21 @@ footer .logo b{color:var(--navy)}
 <p class="sub">Our ERP has many salient features that a school requires for the smooth functioning of day-to-day tasks. This most advanced School ERP allows schools to go paperless and have control over each and every report with just a click.</p>
 </div>
 <div class="why-bar" id="whyBar">
-<button class="on" data-w="w1"><span>🖥️</span>Interface</button>
-<button data-w="w2"><span>🔒</span>Security</button>
-<button data-w="w3"><span>🤝</span>Support</button>
-<button data-w="w4"><span>🌍</span>Accessibility</button>
-<button data-w="w5"><span>🔄</span>Migrations</button>
-<button data-w="w6"><span>📩</span>Communications</button>
-<button data-w="w7"><span>🌿</span>Paperless</button>
+<button class="on" data-w="w1"><span><img src="assets/why/interface.jpg" alt="User-friendly interface" loading="lazy"></span>Interface</button>
+<button data-w="w2"><span><img src="assets/why/security.jpg" alt="Data security" loading="lazy"></span>Security</button>
+<button data-w="w3"><span><img src="assets/why/support.jpg" alt="Client support" loading="lazy"></span>Support</button>
+<button data-w="w4"><span><img src="assets/why/accessibility.jpg" alt="Accessibility" loading="lazy"></span>Accessibility</button>
+<button data-w="w5"><span><img src="assets/why/migrations.jpg" alt="Data migration" loading="lazy"></span>Migrations</button>
+<button data-w="w6"><span><img src="assets/why/communications.jpg" alt="Communication" loading="lazy"></span>Communications</button>
+<button data-w="w7"><span><img src="assets/why/paperless.jpg" alt="Paperless work" loading="lazy"></span>Paperless</button>
 </div>
-<div class="why-panel on" id="w1"><div class="txt"><h3>User-Friendly Interface</h3><p>Our School ERP is created with users in mind. Anyone with basic knowledge of computers and email can start using it within a few minutes of their first login — easy, interactive and efficient, without technical help from an engineer.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art">🖥️</div></div>
-<div class="why-panel" id="w2"><div class="txt"><h3>Data Security and Backup</h3><p>A cloud-based service saves data securely with automatic backup, so the school doesn't invest in hardware. OTP authentication, role-based access and audit logs are maintained throughout.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art">🔒</div></div>
-<div class="why-panel" id="w3"><div class="txt"><h3>Excellent Client Support</h3><p>Better assistance with satisfying resolutions for any software issue, plus a dedicated parent help desk for login and fee queries — resolved at the earliest.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art">🤝</div></div>
-<div class="why-panel" id="w4"><div class="txt"><h3>Anytime and Anywhere Accessibility</h3><p>Cloud-based technology allows the ERP to be used anywhere, anytime. All that is required is an internet connection.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art">🌍</div></div>
-<div class="why-panel" id="w5"><div class="txt"><h3>Easy Data Migration</h3><p>Implementation is well-planned and setup is done without taking much time, with data porting of previous years' records.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art">🔄</div></div>
-<div class="why-panel" id="w6"><div class="txt"><h3>Easy and Faster Communication</h3><p>Parents no longer visit school for every discussion. Daily remarks, circulars and alerts facilitate faster, more efficient communication between parents and school.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art">📩</div></div>
-<div class="why-panel" id="w7"><div class="txt"><h3>Paperless Work &amp; Better Reporting</h3><p>End the paperwork and the risk of lost records. Fee reports, admission reports and every management report — ready in one click, with zero downtime.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art">🌿</div></div>
+<div class="why-panel on" id="w1"><div class="txt"><h3>User-Friendly Interface</h3><p>Our School ERP is created with users in mind. Anyone with basic knowledge of computers and email can start using it within a few minutes of their first login — easy, interactive and efficient, without technical help from an engineer.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art"><img src="assets/why/interface.jpg" alt="User-friendly interface illustration" loading="lazy"></div></div>
+<div class="why-panel" id="w2"><div class="txt"><h3>Data Security and Backup</h3><p>A cloud-based service saves data securely with automatic backup, so the school doesn't invest in hardware. OTP authentication, role-based access and audit logs are maintained throughout.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art"><img src="assets/why/security.jpg" alt="Data security illustration" loading="lazy"></div></div>
+<div class="why-panel" id="w3"><div class="txt"><h3>Excellent Client Support</h3><p>Better assistance with satisfying resolutions for any software issue, plus a dedicated parent help desk for login and fee queries — resolved at the earliest.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art"><img src="assets/why/support.jpg" alt="Client support illustration" loading="lazy"></div></div>
+<div class="why-panel" id="w4"><div class="txt"><h3>Anytime and Anywhere Accessibility</h3><p>Cloud-based technology allows the ERP to be used anywhere, anytime. All that is required is an internet connection.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art"><img src="assets/why/accessibility.jpg" alt="Accessibility illustration" loading="lazy"></div></div>
+<div class="why-panel" id="w5"><div class="txt"><h3>Easy Data Migration</h3><p>Implementation is well-planned and setup is done without taking much time, with data porting of previous years' records.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art"><img src="assets/why/migrations.jpg" alt="Data migration illustration" loading="lazy"></div></div>
+<div class="why-panel" id="w6"><div class="txt"><h3>Easy and Faster Communication</h3><p>Parents no longer visit school for every discussion. Daily remarks, circulars and alerts facilitate faster, more efficient communication between parents and school.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art"><img src="assets/why/communications.jpg" alt="Communication illustration" loading="lazy"></div></div>
+<div class="why-panel" id="w7"><div class="txt"><h3>Paperless Work &amp; Better Reporting</h3><p>End the paperwork and the risk of lost records. Fee reports, admission reports and every management report — ready in one click, with zero downtime.</p><a class="readmore" href="#demo">Connect with us →</a></div><div class="why-art"><img src="assets/why/paperless.jpg" alt="Paperless work illustration" loading="lazy"></div></div>
 </div></section>
 
 <section class="sec clients-sec" id="clients"><div class="wrap">
@@ -648,12 +661,21 @@ footer .logo b{color:var(--navy)}
 <footer><div class="wrap">
 <div class="foot-min">
 <div>
-<a class="logo" href="/"><img class="mark" src="logo.svg" alt="TheDigitalWork logo"><span><b>TheDigitalWork</b><small>School ERP for Modern Schools</small></span></a>
+<a class="logo" href="/"><img class="mark" src="logo-icon.png" alt="TheDigitalWork logo"><span><b>TheDigitalWork</b><small>School ERP for Modern Schools</small></span></a>
 <p>School ERP, mobile apps aur smart technology — sirf schools ke liye. Saath me school websites bhi.</p>
 </div>
-<nav class="foot-links">
-<a href="#offerings">Platform</a><a href="#app">Mobile App</a><a href="#why">Why Us</a><a href="#clients">Schools</a><a href="#demo">Book a Demo</a>
-</nav>
+<nav class="foot-list"><h4>Platform</h4><ul>
+<li><a href="#offerings">School ERP</a></li>
+<li><a href="#app">Mobile App</a></li>
+<li><a href="#offerings">E-Learning</a></li>
+<li><a href="smart-campus.html">Smart Campus</a></li>
+</ul></nav>
+<nav class="foot-list"><h4>Company</h4><ul>
+<li><a href="#why">Why Us</a></li>
+<li><a href="#clients">Schools</a></li>
+<li><a href="#screens">Screenshots</a></li>
+<li><a href="#demo">Book a Demo</a></li>
+</ul></nav>
 <div class="foot-contact">
 <span>📞 <a href="tel:+918126812317">+91 81268 12317</a></span>
 <span>✉️ <a href="mailto:hello@thedigitalwork.in">hello@thedigitalwork.in</a></span>
@@ -682,7 +704,7 @@ footer .logo b{color:var(--navy)}
 // Hero slider
 const slides=document.querySelectorAll('.slide'),dotsBox=document.getElementById('dots');let cur=0,timer;
 slides.forEach((_,i)=>{const b=document.createElement('button');if(i===0)b.className='on';b.onclick=()=>go(i);dotsBox.appendChild(b)});
-const scenes=document.querySelectorAll('.scene');function go(i){slides[cur].classList.remove('on');scenes[cur].classList.remove('on');dotsBox.children[cur].classList.remove('on');cur=i;slides[cur].classList.add('on');scenes[cur].classList.add('on');dotsBox.children[cur].classList.add('on');restart()}
+const scenes=document.querySelectorAll('.scene'),hbg=document.querySelectorAll('.hero-bg');function go(i){slides[cur].classList.remove('on');scenes[cur].classList.remove('on');if(hbg[cur])hbg[cur].classList.remove('on');dotsBox.children[cur].classList.remove('on');cur=i;slides[cur].classList.add('on');scenes[cur].classList.add('on');if(hbg[cur])hbg[cur].classList.add('on');dotsBox.children[cur].classList.add('on');restart()}
 function restart(){clearInterval(timer);timer=setInterval(()=>go((cur+1)%slides.length),5600)}
 restart();
 // Offerings tabs
